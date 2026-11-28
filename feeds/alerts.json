@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:33:24Z",
+  "generated_at": "2026-11-28T21:35:27Z",
   "alerts": [
     {
       "source": "International IDEA",
@@ -34,8 +34,8 @@
     {
       "source": "WTO Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 12,
-      "message": "WTO Careers has failed for 12 consecutive pipeline runs."
+      "consecutive_failures": 13,
+      "message": "WTO Careers has failed for 13 consecutive pipeline runs."
     },
     {
       "source": "Policy Exchange",
