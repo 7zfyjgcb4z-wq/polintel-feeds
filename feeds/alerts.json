@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:17:48Z",
+  "generated_at": "2026-11-28T17:51:11Z",
   "alerts": [
     {
       "source": "International IDEA",
@@ -28,8 +28,8 @@
     {
       "source": "IMF Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 6,
-      "message": "IMF Careers has failed for 6 consecutive pipeline runs."
+      "consecutive_failures": 7,
+      "message": "IMF Careers has failed for 7 consecutive pipeline runs."
     },
     {
       "source": "WTO Careers",
