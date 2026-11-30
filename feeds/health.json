@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T22:26:33Z",
+  "generated_at": "2026-11-30T20:25:28Z",
   "country_last_run": {
-    "brussels": "2026-11-29T16:25:05Z",
-    "internship_graduate": "2026-11-29T18:21:47Z",
+    "benelux": "2026-11-29T19:56:43Z",
     "uk": "2026-09-29T11:12:53Z",
     "us": "2026-11-29T22:26:33Z",
+    "internship_graduate": "2026-11-29T18:21:47Z",
+    "brussels": "2026-11-30T20:25:28Z",
     "pan-eu": "2026-11-29T21:35:13Z",
     "dach": "2026-11-29T19:56:36Z",
-    "southern": "2026-11-29T19:56:40Z",
-    "benelux": "2026-11-29T19:56:43Z"
+    "southern": "2026-11-29T19:56:40Z"
   },
   "feed_item_counts": {
     "benelux-national-politics.xml": 0,
     "benelux-political-parties.xml": 14,
     "benelux-think-tanks.xml": 0,
     "brussels-eu-affairs.xml": 106,
-    "brussels-eu-institutions.xml": 87,
+    "brussels-eu-institutions.xml": 90,
     "brussels-fellowships.xml": 0,
-    "brussels-international-orgs.xml": 0,
+    "brussels-international-orgs.xml": 1,
     "brussels-ngos.xml": 0,
     "brussels-think-tanks.xml": 2,
     "cee-national-politics.xml": 0,
@@ -81,19 +81,35 @@
       "count": 53
     },
     {
+      "feed": "southern-trade-associations.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "nordics-national-politics.xml",
+      "type": "no_sources"
+    },
+    {
       "feed": "brussels-ngos.xml",
       "type": "no_sources"
     },
     {
-      "feed": "internship_graduate-us-congress.xml",
+      "feed": "cee-national-politics.xml",
       "type": "no_sources"
     },
     {
-      "feed": "dach-think-tanks.xml",
+      "feed": "southern-think-tanks.xml",
       "type": "no_sources"
     },
     {
       "feed": "dach-trade-associations.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "internship_graduate-us-fellowships.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "nordics-think-tanks.xml",
       "type": "no_sources"
     },
     {
@@ -105,23 +121,19 @@
       "type": "no_sources"
     },
     {
+      "feed": "uk-trade-associations.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "dach-think-tanks.xml",
+      "type": "no_sources"
+    },
+    {
       "feed": "cee-think-tanks.xml",
       "type": "no_sources"
     },
     {
-      "feed": "cee-national-politics.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-general.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-us-fellowships.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "nordics-national-politics.xml",
+      "feed": "internship_graduate-us-congress.xml",
       "type": "no_sources"
     },
     {
@@ -129,27 +141,15 @@
       "type": "no_sources"
     },
     {
+      "feed": "internship_graduate-us-campaigns.xml",
+      "type": "no_sources"
+    },
+    {
       "feed": "dach-foundations.xml",
       "type": "no_sources"
     },
     {
-      "feed": "southern-trade-associations.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "nordics-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "southern-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "uk-trade-associations.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "southern-public-affairs.xml",
+      "feed": "internship_graduate-general.xml",
       "type": "no_sources"
     },
     {
@@ -157,7 +157,7 @@
       "type": "no_sources"
     },
     {
-      "feed": "internship_graduate-us-campaigns.xml",
+      "feed": "southern-public-affairs.xml",
       "type": "no_sources"
     }
   ],
@@ -775,7 +775,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 554,
+      "consecutive_zero_runs": 555,
       "status": "dead"
     },
     {
@@ -1281,7 +1281,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 744,
+      "consecutive_zero_runs": 745,
       "status": "dead"
     },
     {
@@ -1303,7 +1303,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 564,
+      "consecutive_zero_runs": 565,
       "status": "dead"
     },
     {
@@ -1567,7 +1567,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 744,
+      "consecutive_zero_runs": 745,
       "status": "dead"
     },
     {
@@ -1633,7 +1633,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 564,
+      "consecutive_zero_runs": 565,
       "status": "dead"
     },
     {
@@ -1875,7 +1875,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 554,
+      "consecutive_zero_runs": 555,
       "status": "dead"
     },
     {
@@ -2337,7 +2337,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 554,
+      "consecutive_zero_runs": 555,
       "status": "dead"
     },
     {
@@ -2381,7 +2381,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 744,
+      "consecutive_zero_runs": 745,
       "status": "dead"
     },
     {
@@ -2447,7 +2447,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 744,
+      "consecutive_zero_runs": 745,
       "status": "dead"
     },
     {
@@ -2645,7 +2645,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 744,
+      "consecutive_zero_runs": 745,
       "status": "dead"
     },
     {
@@ -2887,7 +2887,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 744,
+      "consecutive_zero_runs": 745,
       "status": "dead"
     },
     {
@@ -3051,17 +3051,17 @@
       "feed": "brussels-eu-affairs.xml",
       "scraper_tier": "dedicated",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
-      "last_run_new": 73,
-      "last_run_found": 73,
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
+      "last_run_new": 75,
+      "last_run_found": 75,
       "last_run_failed": false,
       "last_error": null,
       "active_rows": 106,
-      "new_7d": 22,
-      "new_28d": 119,
-      "new_prev_28d": 69,
-      "median_lifetime_days": 10.99,
+      "new_7d": 24,
+      "new_28d": 122,
+      "new_prev_28d": 72,
+      "median_lifetime_days": 11.15,
       "stub_share": null,
       "consecutive_zero_runs": 0,
       "status": "healthy"
@@ -3073,7 +3073,7 @@
       "feed": "brussels-eu-institutions.xml",
       "scraper_tier": "dedicated",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3095,7 +3095,7 @@
       "feed": "brussels-eu-institutions.xml",
       "scraper_tier": "dedicated",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3117,8 +3117,8 @@
       "feed": "brussels-eu-affairs.xml",
       "scraper_tier": "dedicated",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
       "last_run_new": 0,
       "last_run_found": 0,
       "last_run_failed": false,
@@ -3129,7 +3129,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 743,
+      "consecutive_zero_runs": 744,
       "status": "dead"
     },
     {
@@ -3139,7 +3139,7 @@
       "feed": "brussels-eu-affairs.xml",
       "scraper_tier": "dedicated",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3161,17 +3161,17 @@
       "feed": "brussels-eu-institutions.xml",
       "scraper_tier": "selector",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
       "last_run_new": 36,
       "last_run_found": 36,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": 87,
-      "new_7d": 13,
-      "new_28d": 50,
+      "active_rows": 90,
+      "new_7d": 11,
+      "new_28d": 52,
       "new_prev_28d": 41,
-      "median_lifetime_days": 10.99,
+      "median_lifetime_days": 11.16,
       "stub_share": null,
       "consecutive_zero_runs": 0,
       "status": "healthy"
@@ -3183,7 +3183,7 @@
       "feed": "brussels-eu-institutions.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3205,7 +3205,7 @@
       "feed": "brussels-international-orgs.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3227,7 +3227,7 @@
       "feed": "brussels-international-orgs.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3249,7 +3249,7 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3271,7 +3271,7 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3293,8 +3293,8 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "selector",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
       "last_run_new": 0,
       "last_run_found": 0,
       "last_run_failed": false,
@@ -3305,7 +3305,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": 8.19,
       "stub_share": null,
-      "consecutive_zero_runs": 54,
+      "consecutive_zero_runs": 55,
       "status": "dead"
     },
     {
@@ -3315,7 +3315,7 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3337,7 +3337,7 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3359,8 +3359,8 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
       "last_run_new": 1,
       "last_run_found": 1,
       "last_run_failed": false,
@@ -3381,7 +3381,7 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3403,7 +3403,7 @@
       "feed": "brussels-ngos.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3425,7 +3425,7 @@
       "feed": "brussels-ngos.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3447,7 +3447,7 @@
       "feed": "brussels-ngos.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3469,7 +3469,7 @@
       "feed": "brussels-fellowships.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3491,7 +3491,7 @@
       "feed": "brussels-fellowships.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3513,7 +3513,7 @@
       "feed": "brussels-fellowships.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3535,8 +3535,8 @@
       "feed": "brussels-fellowships.xml",
       "scraper_tier": "selector",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
       "last_run_new": 0,
       "last_run_found": 0,
       "last_run_failed": false,
@@ -3547,7 +3547,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 432,
+      "consecutive_zero_runs": 433,
       "status": "dead"
     },
     {
@@ -3557,8 +3557,8 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
       "last_run_new": 11,
       "last_run_found": 11,
       "last_run_failed": false,
@@ -3579,7 +3579,7 @@
       "feed": "brussels-think-tanks.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3601,7 +3601,7 @@
       "feed": "brussels-ngos.xml",
       "scraper_tier": "generic",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3623,20 +3623,20 @@
       "feed": "brussels-international-orgs.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-11-29T16:25:05Z",
-      "last_success_at": "2026-11-29T16:25:05Z",
-      "last_run_new": 0,
-      "last_run_found": 0,
+      "last_run_at": "2026-11-30T20:25:28Z",
+      "last_success_at": "2026-11-30T20:25:28Z",
+      "last_run_new": 1,
+      "last_run_found": 1,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": null,
-      "new_7d": null,
-      "new_28d": null,
+      "active_rows": 1,
+      "new_7d": 1,
+      "new_28d": 1,
       "new_prev_28d": 1,
-      "median_lifetime_days": null,
+      "median_lifetime_days": 0.0,
       "stub_share": null,
-      "consecutive_zero_runs": 252,
-      "status": "dead"
+      "consecutive_zero_runs": 0,
+      "status": "healthy"
     },
     {
       "name": "EurActiv Jobs",
@@ -3645,7 +3645,7 @@
       "feed": "brussels-eu-affairs.xml",
       "scraper_tier": "rss_feed",
       "enabled": false,
-      "last_run_at": "2026-11-29T16:25:05Z",
+      "last_run_at": "2026-11-30T20:25:28Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -3739,12 +3739,12 @@
       "last_run_found": 200,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": 277,
+      "active_rows": 260,
       "new_7d": 93,
       "new_28d": 251,
       "new_prev_28d": 141,
       "median_lifetime_days": 4.06,
-      "stub_share": 0.0505,
+      "stub_share": 0.0538,
       "consecutive_zero_runs": 0,
       "status": "healthy"
     },
@@ -3877,7 +3877,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 735,
+      "consecutive_zero_runs": 736,
       "status": "dead"
     },
     {
@@ -3899,7 +3899,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 735,
+      "consecutive_zero_runs": 736,
       "status": "dead"
     },
     {
@@ -3921,7 +3921,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 735,
+      "consecutive_zero_runs": 736,
       "status": "dead"
     },
     {
@@ -3965,7 +3965,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 735,
+      "consecutive_zero_runs": 736,
       "status": "dead"
     },
     {
@@ -3987,7 +3987,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 735,
+      "consecutive_zero_runs": 736,
       "status": "dead"
     },
     {
@@ -4003,7 +4003,7 @@
       "last_run_found": 460,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": 864,
+      "active_rows": 849,
       "new_7d": 97,
       "new_28d": 392,
       "new_prev_28d": 367,
@@ -4025,7 +4025,7 @@
       "last_run_found": 50,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": 83,
+      "active_rows": 82,
       "new_7d": 7,
       "new_28d": 37,
       "new_prev_28d": 63,
@@ -4163,7 +4163,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 735,
+      "consecutive_zero_runs": 736,
       "status": "dead"
     },
     {
@@ -4405,7 +4405,7 @@
       "new_prev_28d": 3,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 46,
+      "consecutive_zero_runs": 47,
       "status": "dead"
     },
     {
@@ -4641,7 +4641,7 @@
       "last_run_found": 2,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": 6,
+      "active_rows": 5,
       "new_7d": null,
       "new_28d": null,
       "new_prev_28d": 5,
@@ -5939,7 +5939,7 @@
       "last_run_found": 452,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": 1115,
+      "active_rows": 1088,
       "new_7d": 164,
       "new_28d": 656,
       "new_prev_28d": 616,
