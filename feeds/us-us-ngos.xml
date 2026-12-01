@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Director of Development</title>
       <link>https://www.foundationlist.org/job-details/director-of-development-29-291/</link>
@@ -46,15 +46,6 @@
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
-      <title>Development Specialist</title>
-      <link>https://www.foundationlist.org/job-details/development-specialist-18/</link>
-      <description>The Development Specialist is responsible for the Suncoast Jazz Festival's fundraising, donor engagement, and community partnership efforts. This role helps strengthen relationships with sponsors, donors, and community partners while supporting the p</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/development-specialist-18/</guid>
-      <category>US NGOs &amp; Advocacy</category>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Foundation List</dc:creator>
-    <polintel:location>United States</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
-    <item>
       <title>President &amp; Chief Executive Officer</title>
       <link>https://www.foundationlist.org/job-details/president-chief-executive-officer-11/</link>
       <description>Mission Statement: We provide essential services that remove barriers, strengthen families, and promote healing when children need healthcare. Purpose and Scope The President &amp;amp;amp; Chief Executive Officer (CEO) oversees a three-person managemen</description>
@@ -73,15 +64,6 @@
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
-      <title>Individual Giving Manager</title>
-      <link>https://www.foundationlist.org/job-details/individual-giving-manager-23/</link>
-      <description>New York Focus, New York’s only statewide nonprofit newsroom, is seeking its inaugural Individual Giving Manager to support its major donor program and lead its development operations and membership campaigns. This role sits at the center of our indi</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/individual-giving-manager-23/</guid>
-      <category>US NGOs &amp; Advocacy</category>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Foundation List</dc:creator>
-    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
-    <item>
       <title>Chief Advancement Officer</title>
       <link>https://www.foundationlist.org/job-details/chief-advancement-officer-24/</link>
       <description>Chief Advancement Officer Arcadia University Glenside, Pennsylvania Arcadia University seeks a seasoned, creative, successful, and strategic advancement professional to serve as the next Chief Advancement Officer (CAO). Reporting to the President,</description>
@@ -90,15 +72,6 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:location>San</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
-    <item>
-      <title>Chief Financial and Administrative Officer</title>
-      <link>https://www.foundationlist.org/job-details/chief-financial-and-administrative-officer-5/</link>
-      <description>JOB SUMMARY: FFA is a non-profit, dynamic youth organization that is growing the next generation of leaders who will change the world. FFA makes a positive difference in the lives of students by developing their potential for premier leadership, p</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/chief-financial-and-administrative-officer-5/</guid>
-      <category>US NGOs &amp; Advocacy</category>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Foundation List</dc:creator>
-    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
       <title>Senior Philanthropy Advisor, Technology Sector Engagement</title>
       <link>https://www.foundationlist.org/job-details/senior-philanthropy-advisor-technology-sector-engagement/</link>
@@ -754,6 +727,15 @@
       <guid isPermaLink="false">https://www.foundationlist.org/job-details/research-analyst-6/</guid>
       <category>US NGOs &amp; Advocacy</category>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Director, Chinese Technology and Economics / Trustee Chair</title>
+      <link>https://www.foundationlist.org/job-details/director-chinese-technology-and-economics-trustee-chair/</link>
+      <description>The Center for Strategic and International Studies (CSIS) is a non-profit, bipartisan public policy organization established in 1962 to provide strategic insights and practical policy solutions to decision makers concerned with global security and pr</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/director-chinese-technology-and-economics-trustee-chair/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
