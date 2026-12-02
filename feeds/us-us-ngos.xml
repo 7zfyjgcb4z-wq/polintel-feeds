@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Director of Development</title>
       <link>https://www.foundationlist.org/job-details/director-of-development-29-291/</link>
@@ -230,15 +230,6 @@
       <link>https://www.foundationlist.org/job-details/head-of-philanthropy/</link>
       <description>POSITION OVERVIEW As the impact of AI accelerates the organization's mission to protect and prepare children, philanthropic support will be essential for delivering fast, high-impact solutions. The newly created Head of Philanthropy role will lead</description>
       <guid isPermaLink="false">https://www.foundationlist.org/job-details/head-of-philanthropy/</guid>
-      <category>US NGOs &amp; Advocacy</category>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Foundation List</dc:creator>
-    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
-    <item>
-      <title>Director of Operations and Grants Management</title>
-      <link>https://www.foundationlist.org/job-details/director-of-operations-and-grants-management/</link>
-      <description>Location: Remote (based in the U.S.) with travel within the U.S. Reports to: Executive Director Type: Full-time Salary Range: $170,000–$200,000 plus benefits, including health coverage and retirement contributions. Position posted: 10/2026. Ap</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/director-of-operations-and-grants-management/</guid>
       <category>US NGOs &amp; Advocacy</category>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
@@ -738,5 +729,14 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Development Director</title>
+      <link>https://www.foundationlist.org/job-details/development-director-147/</link>
+      <description>Position Location: Hybrid: part remote and part based in one of our offices in New York City, Washington, D.C., or Philadelphia) Reports to: Executive Director FLSA Status: Salaried- Exempt Employment Type: Full-time, 40 hours/week Wor</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/development-director-147/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:location>New York City</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
 </rss>
