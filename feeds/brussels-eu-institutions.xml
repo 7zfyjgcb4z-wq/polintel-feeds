@@ -587,124 +587,6 @@ https://www.eeas.europa.eu/eeas/eeas-privacy-statement-data-protection-notice-pu
       <dc:creator>European External Action Service</dc:creator>
     <polintel:descriptionSource>readability</polintel:descriptionSource></item>
     <item>
-      <title>IT Service Officer – Access Management - Contract Agent FGIV EEAS Headquarters – Job No 514948</title>
-      <link>https://www.eeas.europa.eu/eeas/it-service-officer-access-management-contract-agent-fgiv-eeas-headquarters-job-no-514948_en</link>
-      <description>WE ARE
-The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, security, and the interests of the EU across the globe. It brings together European civil servants, diplomats from EU Member States, national experts and local staff worldwide.
-The EEAS supports the High Representative in the exercise of her mandate to steer the Union’s CFSP, including the Common Security and Defence Policy (CSDP), to represent the EU on issues relating to the CFSP and to chair the Foreign Affairs Council. It also supports her as Vice-President of the Commission with regard to her responsibilities within the Commission, including the coordination of other aspects of the EU’s external action. The EEAS works in close cooperation with the EU Member States, the General Secretariat of the Council, the services of the Commission and the Secretariat General of the European Parliament.
-The EEAS Headquarters are in Brussels. It is also responsible for the management of the network of 145 Union Delegations and Offices worldwide. These Diplomatic Representations play a vital role in representing the EU in the country where they are based, in promoting the values and interests of the EU, and in building networks and partnerships. They are responsible for all policy areas of the relationship between the EU and the host country/organisation.
-The main mission of the EEAS Digital Solutions division is to assist the EEAS and the worldwide network of Delegations in achieving its strategic objectives by supporting administrative and core business processes with modern Information and Communication Technology tools. SCS.5 is a multifaceted Division, including both EEAS staff and in-house service providers, organised in four sectors: Governance &amp; Policies, DevSecOPS &amp; IT Operations, Cyber Security and Network Security.
-WE PROPOSE
-The position of
-IT Service Officer
-– Access Management
-contract agent FGIV as per Article 3b of the Conditions of Employment of Other Servants of the European Union (hereafter, the “CEOS”).
-The IT Service Officer will support and strengthen access control, managing Identity and Access Management (IAM) and Privileged Access Management (PAM) within a complex, multi-application and multi-layer IT architecture.
-The successful candidate will be responsible for the operational and governance aspects of privileged access and secure IT administration, including the analysis of access rights across diverse applications, evaluation of existing access management governance, and the implementation of improvements aligned with security and compliance requirements. The role requires a hands-on operations profile, combining technical expertise with structured analysis and close collaboration with internal stakeholders and external service providers.
-In addition to demonstrating very good analytical and organisational skills, the successful candidate will have to be pro-active and be able to follow the procedures on an autonomous basis.
-The ability to build and maintain good human relations within the teams and with our internal customers is essential. The selected candidate should demonstrate significant relevant experience.
-Subject to having passed the CAST exam, the successful candidate will be offered a contract agent position (Function group IV), as per Article 3b of the CEOS, on the basis of a contract with an initial duration of one year. This contract may be successively renewed up to a maximum duration of six years, subject to the maximum duration of engagement by the EEAS allowed under successive limited duration contracts of different types.
-PLACE and DATE OF EMPLOYMENT
-‎EEAS Headquarters, Brussels, Belgium
-Post available:
-immediately
-LEGAL BASIS FOR RECRUITMENT TO THIS POSITION
-The vacancy is to be filled in accordance with the conditions stipulated under the CEOS, in particular Article 82 thereof.
-WE LOOK FOR
-We are seeking a Senior IT Officer to support and strengthen access control, managing Identity and Access Management (IAM) and Privileged Access Management (PAM) within a complex, multi-application and multi-layer IT architecture.
-The key responsibilities include:
-Solution Design &amp; Implementation
-Design and implement PAM and IAM solutions aligned with business and security requirements.
-Deploy and configure provisioning workflows (Joiner / Mover / Leaver processes).
-Integrate IAM/PAM solutions with Active Directory / LDAP and enterprise applications (SAP, ServiceNow, databases, internal systems).
-Define access governance models and role-based access controls (RBAC).
-Participate in architecture reviews and security assessments.
-Provisioning &amp; Deprovisioning Management
-Implement automated identity provisioning processes.
-Ensure secure and timely deprovisioning of accounts and access rights upon termination or role change.
-Guarantee full removal of privileged access when no longer required.
-Prevent orphan, dormant, or shared accounts.
-Ensure compliance with Joiner/Mover/Leaver lifecycle controls.
-Perform regular reconciliation between IAM/PAM systems and target systems.
-Operations, Usage &amp; Monitoring
-Ensure daily operational support of PAM and IAM platforms.
-Monitor solution usage, privileged session activities, and access patterns.
-Analyse usage reports and detect anomalies or misuse.
-Ensure proper use of privileged access according to internal policies.
-Manage session recordings, password vaulting, and approval workflows.
-Produce periodic reports on access usage, privileged account activity, and compliance indicators.
-Support internal and external audits with usage evidence and logs.
-Handle incidents, service requests, and problem management.
-Perform upgrades, patches, and system hardening.
-Security &amp; Compliance
-Enforce least privilege and segregation of duties principles.
-Ensure compliance with internal security policies and regulatory frameworks.
-Conduct periodic access reviews and certifications.
-Participate in risk assessments and remediation plans.
-Monitor and remediate security vulnerabilities.
-Continuous Improvement
-Identify automation opportunities to reduce manual access management.
-Improve provisioning and deprovisioning processes.
-Strengthen monitoring and access governance maturity.
-Stay up to date with emerging cybersecurity threats and technologies.
-Procurement and Contract Management
-Manage projects/procurements related to the field of expertise.
-Prepare calls for tender (definition of terms of reference) and participate in the selection process.
-Follow-up contract performance (deadlines, specifications, expenditure, etc.).
-Follow-up sub-contracted staff: work programme, workload, work organisation, schedules, priorities, review of deliverables.
-Ensure contract performance and fulfillment of reporting procedures when contracts are used during the implementation of projects.
-Internal Communication
-The job is a key position for an experienced technical IT Officer looking for a dynamic working environment and challenging projects within a friendly, motivated and supportive team. Main working language is English, French is a strong asset.
-Eligibility criteria
-In addition to the conditions set out in Article 82 of the CEOS and in the Commission Decision C(2017) 6760 final , which is applicable to the EEAS by virtue of the Decision ADMIN(2018) 4 of the High Representative, candidates must:
-have passed a valid EPSO CAST in FG IV, or be registered in the EPSO Permanent CAST for FG IV (
-https://eu-careers.europa.eu/en/contract-staff-selection-procedures-always-open-registration
-).
-In the latter case, while the registration will make the candidate eligible for the selection procedure, the recruitment of a candidate on this vacant post will be subject to his/her successfully passing the CAST exam;
-have completed university studies of at least three years attested by a diploma;
-have the capacity to work in the languages of the CFSP and external relations (English and French) necessary for the performance of their duties;
-be a national of one of the Member States of the European Union and enjoy full rights as a citizen.
-Selection criteria
-A university degree in Information Technology, Computer Science, Cybersecurity, Engineering, or a related discipline, or an equivalent level of professional experience.
-Proven
-senior-level professional technical experience
-in security operations, access management, or secure system administration within complex IT environments.
-Demonstrated hands-on experience with:
-Privileged Access Management (PAM)
-and
-Identity Access Management (IAM)
-solutions
-Access rights analysis and review across applications and infrastructures
-Secure IT and local system administration with a strong security focus
-Experience in
-identity and access governance
-, role-based access control, and accreditation processes is a strong asset;
-Proven experience in
-project implementation and follow-up
-, as well as in the coordination of
-external suppliers and service providers
-.
-Strong analytical skills, with the ability to understand and assess complex IT architectures and access models;
-Hands-on and methodical approach to security operations, including the ability to translate governance requirements into practical technical controls;
-Ability to manage sensitive and privileged information with a high level of integrity and discretion;
-Strong organisational skills and the ability to manage multiple priorities in a structured way;
-Clear and effective communication skills, enabling interaction with technical experts, application owners, auditors, and management.
-Ability to work effectively in a
-multicultural and international environment
-.
-Excellent knowledge of English
-(main working language).
-strong drafting and analytical skills combined with sound judgement;
-strong service attitude;
-be a flexible team player.
-Furthermore:
-professional certifications in IT Security;
-experience of </description>
-      <guid isPermaLink="false">https://www.eeas.europa.eu/eeas/it-service-officer-access-management-contract-agent-fgiv-eeas-headquarters-job-no-514948_en</guid>
-      <category>EU Institutions</category>
-      <dc:creator>European External Action Service</dc:creator>
-    <polintel:descriptionSource>readability</polintel:descriptionSource></item>
-    <item>
       <title>Open-Source Intelligence analyst</title>
       <link>https://www.eeas.europa.eu/eeas/open-source-intelligence-analyst_en</link>
       <description>WE ARE
@@ -5529,5 +5411,213 @@ Candidates who do not already have a valid PSC will be required to go through th
       <category>EU Institutions</category>
       <dc:creator>European External Action Service</dc:creator>
     <polintel:descriptionSource>readability</polintel:descriptionSource></item>
+    <item>
+      <title>Security Desk Officer - Contract Agent FGIV - EEAS Headquarters - GII.CRC.3 - Job no 531873</title>
+      <link>https://www.eeas.europa.eu/eeas/security-desk-officer-contract-agent-fgiv-eeas-headquarters-giicrc3-job-no-531873_en</link>
+      <description>WE ARE
+The European External Action Service (EEAS) is the European Union’s diplomatic service. Since 2011, the EEAS carries out the EU’s Common Foreign and Security Policy (CFSP) to promote peace, prosperity, security, and the interests of the EU across the globe. It brings together European civil servants, diplomats from EU Member States, national experts and local staff worldwide.
+The EEAS supports the High Representative in the exercise of her mandate to steer the Union’s CFSP, including the Common Security and Defence Policy (CSDP), to represent the EU on issues relating to the CFSP and to chair the Foreign Affairs Council. It also supports her as Vice-President of the Commission with regard to her responsibilities within the Commission, including the coordination of other aspects of the EU’s external action. The EEAS works in close cooperation with the EU Member States, the General Secretariat of the Council, the services of the Commission and the Secretariat General of the European Parliament.
+The EEAS Headquarters are in Brussels. It is also responsible for the management of the network of 145 Union Delegations and Offices worldwide. These Diplomatic Representations play a vital role in representing the EU in the country where they are based, in promoting the values and interests of the EU, and in building networks and partnerships. They are responsible for all policy areas of the relationship between the EU and the host country/organisation.
+The EEAS Field Security Division (EEAS GII.CRC.3) is part of the EEAS Crisis Response Centre (CRC). The CRC has a permanent crisis response capability and is the single-entry point on all crisis related issues in the EEAS, bringing together diplomatic, security and intelligence capabilities, and ensuring a close interaction between Delegations, Missions and Operations on the ground when facing a consular or security crisis.
+The EEAS GII.CRC.3 Division is a dynamic team, responsible for providing security advice and support to EU Delegations worldwide, enabling their work and assisting with the fulfilment of the legal duty of care obligation towards the EEAS staff and eligible dependents, assets and information. The Division has three sectors: Operations, Resources &amp; Logistics and Strategy. The Operations sector provides the link between HQ and field operations including the Regional Security Officers/Adviser (RSO/A) network. The Resources and Logistics Sector carries out oversight of the budget lines for Security services contracts worldwide (security static guarding and close protection), coordinates on all security contract tenders, manages the procurement and maintenance of armoured vehicles, personal protective equipment, radio-communications networks, the Division's human resources (including RSO/A network recruitment and rotation), and is involved in all security related financial, budgetary, legal and audit matters. The Strategy Sector is responsible for the drafting of policies, training of Security Management Teams, security e-learning tools, training of RSO/As, Service Level Arrangements and the content of Hostile Environment Awareness Training courses.
+WE PROPOSE
+The position of Security Desk Officer contract agent FGIV as per Article 3b of the Conditions of Employment of Other Servants of the European Union (hereafter, the “CEOS”)
+.
+Under the direct operational oversight of the Team Leader of the assigned geographical area of responsibility, the successful candidate will serve as the primary operational link between EEAS Headquarters in Brussels and the network of Regional Security Advisors and Officers (RSA/O) deployed across EU Delegations. The role entails the following tasks/functions:
+Coordinate the operational activities of RSA/O’s, overseeing the implementation of the EEAS Security Risk Management methodology.
+Review threat and risk assessments.
+Draft mission security advice, and supporting tender procedures, inspections, and security briefings.
+Undertake regular field missions and deploy to EU Delegations to act as an RSA/O or cover absences, including in high-risk or crisis environments.
+Advise the Delegation's Security Management Team (SMT), maintaining local security action and contingency plans, overseeing physical security works and service providers, and supporting staff safety and emergency responses.
+Subject to having passed the CAST exam, the successful candidate will be offered a contract agent position (Function group IV), as per Article 3b of the CEOS, on the basis of a contract with an initial duration of one year. This contract may be successively renewed up to a maximum duration of six years, subject to the maximum duration of engagement by the EEAS allowed under successive limited duration contracts of different types.
+PLACE and DATE OF EMPLOYMENT
+‎EEAS Headquarters, Brussels, Belgium
+Post available:
+immediately
+LEGAL BASIS FOR RECRUITMENT TO THIS POSITION
+The vacancy is to be filled in accordance with the conditions stipulated under the CEOS, in particular Article 82 thereof.
+WE LOOK FOR
+A dynamic, proactive and highly motivated colleague with very good communication and organisational skills and with a developed sense of service. He/she will be entrusted with the following main tasks under the authority of the Head of Division and the Head of Operations:
+HQ daily activities (when not deployed to EU Delegations)
+To be the primary liaison on security topics between the Field Security Division at the EEAS HQ and the Regional Security Advisors and Officers (RSA/O) deployed in the EU Delegations within the geographical area of responsibility.
+To maintain an oversight of all security related issues and security measures in the assigned geographical area.
+To monitor and supervise the application of the EEAS Security Risk Management methodology by the RSA/O’s, and provide support where necessary.
+To ensure coherence and consistency with the EEAS security rules and with implementing provisions.
+To keep a constantly updated overview of RSA/O (floaters and field based) deployments and movements, to ensure business continuity and that all information is up to date at any point.
+To review the analysis and assessment of the level of existing threats to persons, buildings, documents, etc. performed by the RSA/O’s and to give advice on measures to be taken to enhance security measures.
+To assess, endorse and follow up on RSA/O Reports.
+To review and/or draft Mission Security Advice reports for providing security guidance and support to mission performers from EEAS HQ and other EU Institutions and Agencies.
+To respond to briefing requests from hierarchy concerning security related issues and security measures.
+To participate in meetings pertinent to security matters in the geographical area of responsibility.
+To liaise and cooperate with other Institutions and/or stakeholders in the framework of security matters in the geographical area of responsibility.
+To assist the hierarchy in responses to crisis situations.
+To conduct field visits to assess the pertinence of EEAS security risk management strategy and to assess the security set up of the EU Delegations.
+To contribute to the tender procedures for security services contracts and security equipment.
+To contribute to the responses to and follow-up of Inspection reports, in particular to identify cross-cutting issues and to propose a remedying measure.
+To contribute to different trainings and/or seminars to speak about security matters affecting EU Delegations.
+To deliver security training/awareness briefings and drafting of ad hoc reports as requested by the hierarchy.
+To contribute to the development and maintenance of the training needs of the RSA/O network.
+EU Delegations support (field deployments to EU Delegations)
+To deploy in the field to perform the role of a RSA/O (or to cover their absences) as determined by the EEAS Field Security Division. That could include performing long missions to countries under critical risk levels, and working under periods of stress e.g. responding to a range of security incidents and security crises including evacuations.
+To advise the Security Management Team in EU Delegations (SMT), the EEAS Field Security Division, and other Divisions concerned in HQ, on the threat situation in the countries concerned, as well as on appropriate security measures, after having duly collected information, assessed the threats and analysed the risks affecting Delegation’s security assets.
+To prepare and regularly update local threat assessments and security risk assessments, as well as processes risk assessments of the Travel Clearance Applications.
+To recommend the SMT the necessary mitigating measures for compliance with the EEAS Delegations' Security Guidelines, including 'Protection Principles, Guidelines and Standards'.
+To oversee the execution of security measures and keep updated the Delegation Security Action Plan.
+To provide support to the EEAS HQ and the EU Delegation in the area of buildings security management and works (development, implementation and reception), for those matters not requiring specialist training or knowledge. Promoting compliance with the standards and criteria, supervising certain works, testing the functioning of completed works against methodologies and checklists established by the EEAS HQ.
+In the case of necessity, to assist the SMT of the EU Delegations and the EEAS HQ in advising/coordinating on medical emergency incidents, including medical evacuations or repatriations.
+To provide advice and support to the staff of EU Institutions and Agencies and other bodies covered by Service Level Arrangements on missions to the Delegations/Countries designated under the hub.
+To contribute to security designs; supervise the implementation of procedures and/or security works; and the functioning of equipment - for the security of the Delegation's assets.
+To supervise operating procedures when armoured vehicles, close protection teams or/and arme</description>
+      <guid isPermaLink="false">https://www.eeas.europa.eu/eeas/security-desk-officer-contract-agent-fgiv-eeas-headquarters-giicrc3-job-no-531873_en</guid>
+      <category>EU Institutions</category>
+      <dc:creator>European External Action Service</dc:creator>
+    <polintel:descriptionSource>readability</polintel:descriptionSource></item>
+    <item>
+      <title>Policy Officer (Energy), Global Issues &amp; Innovation (GIN) Section</title>
+      <link>https://www.eeas.europa.eu/delegations/united-states-america/policy-officer-energy-global-issues-innovation-gin-section_en</link>
+      <description>We are
+The European Union (EU) is an economic and political partnership between 27 European countries. It plays an important role in international affairs through diplomacy, trade, development aid and working with global organizations. Abroad, the EU is represented through more than 140 diplomatic representations, known also as EU Delegations, which have a similar function to those of an embassy.
+The EU Delegation to the United States of America
+,
+Washington D.C. works in close coordination with the Embassies and Consulates of the 27 EU Member States. We are a fully-fledged diplomatic mission and represent the European Union in dealings with the United States of America government in areas that are part of the EU’s remit.
+We offer
+The post of Policy Officer - Energy (Local Agent Job Profile of Policy Officer, Group I) in the Delegation’s Global Issues &amp; Innovation (GIN) Section, under a fixed-term employment contract of two years, with a possibility of renewal under reserve of budgetary availabilities and operational considerations. For internal candidates holding an indefinite-term contract, alternative contractual arrangements may apply in accordance with institutional policies. The team consists of 17 people and there are occasional atypical working hours.
+Under this post, the recruited person will be attributed functions depending on the needs of the Delegation, and on the changes of these needs. The successful candidate will serve under the supervision and responsibility of the Head of Global Issues &amp; Innovation, providing support, expertise and assistance in energy policy.
+The following main tasks and duties are currently required:
+As a key member of the GIN Section, the Policy Officer (Energy) monitors and reports on energy legislation, policies and markets in the United States. The Policy Officer reports hierarchically to the Head of the GIN Section, who directs, prioritizes and supervises the officer’s work, assigns tasks, and ensures that outputs are aligned with the Delegation’s overall priorities. The officer works in close coordination with the Energy and Climate Counselor on energy policy matters, as well as with relevant colleagues in the Delegation and at Headquarters, with a view to performing the following core tasks:
+Monitoring issues relating to energy policy (including related green transition and recovery aspects), as well as legislative and market developments in the US at national, regional and sectoral levels; identifying opportunities for transatlantic collaboration in support of the EU’s interests;
+Reporting to, and providing advice to, the EEAS and relevant European Commission Directorates-General on significant policy, legislative and business developments in these areas;
+Briefing the EU Ambassador, the Deputy EU Ambassador, the Head of the GIN Section and, where necessary, high-level EU delegations visiting the US on energy and energy-related issues.
+Under the guidance of the Head of the GIN Section, and in close coordination with the Energy and Climate Counselor, the Policy Officer will also contribute to:
+Analyzing significant developments in the field of energy efficiency in buildings, energy security and their intersection with other policy areas;
+Working with the EU Member States in Washington on EU coordination, joint policy actions and outreach activities;
+Building stakeholder relationships and contributing to the design, facilitation and organization of EU-US business interactions and EU-US business forums;
+Preparing and assisting in high-level visits from EU headquarters, including taking the lead on scene-setters and agendas, attending meetings, taking notes, and ensuring follow-up;
+Undertaking any other related tasks assigned by the Head of the GIN Section, as necessary to advance the strategic goals of the EU Delegation, in particular the green transition and recovery agenda.
+In return, you will work in a section with a great team spirit and in an environment, which will allow you to develop professionally and deepen your understanding of the functioning of the European Union.
+The base salary is not negotiable but determined by proof of relevant and verified employment experience, starting from $134K (4 years’ experience), $141K (8 years’ experience), $147K (12 years’ experience) etc. There is a competitive benefits package including personal leave days and public holidays, flexible working hours, health insurance and 401k.
+The expected start date will be 1 February or 1 March 2027.
+Minimum requirements/eligibility criteria
+Minimum of University/Graduate degree or equivalent in energy/environmental studies, political or economic sciences or related field;
+Minimum of 4 years of full-time paid work experience in energy policy or energy regulation. The professional experience must be acquired after the date on which the qualification allowing access to the post was obtained;
+Right to residence and work authorization in the USA at the time of application.
+The European Union does not sponsor visas for Local Agents.
+Selection criteria
+Excellent knowledge of the US government’s energy policies and market trends, including regulatory developments with implications on renewable energy in the US;
+Knowledge of the European Union and its energy and green transition policies desirable;
+Strong analytical and drafting skills; proven ability to understand complex technical EU and US energy regulations and to present the essential elements lucidly and under time pressure;
+Excellent ability to communicate in a clear and structured manner, both verbally and in writing, and to work in a team;
+Excellent working knowledge of the English language.
+How to apply
+The applicant must apply by sending:
+a signed cover/motivation letter;
+indicate in your cover letter which type of US work authorization you have (US citizenship, Green card, EAD);
+a Curriculum Vitæ using one of the Europass templates: (
+https://europass.europa.eu/en
+). Other CV formats will be accepted.
+The CV to include at the minimum, exact job titles, employers’ names and detailed tasks descriptions.
+The resume must also include the names and contact details
+of at least two referees
+who can attest to your professional and personal attributes in the event you are shortlisted for the post. References will only be taken up for those who are shortlisted.
+For all traineeships, please indicate if these are
+paid or unpaid.
+Please state in the subject of your email:
+Ref: 06/26 – Energy Policy Officer – YOUR SURNAME
+The applicant must verify that he/she fulfills all the conditions relating to each document or application condition. The absence of one of these conditions or documents is a reason for the rejection of the application.
+Send your completed application to
+eeasjobs-016@eeas.europa.eu
+by noon (EST) Tuesday 15 December 2026. Applications will not be accepted from any other source.
+The process
+After the deadline for applications, the eligible applications will be admitted to the Selection Committee set up for this purpose.
+Depending on the number of applications received, successive phases of Selection may include shortlisting of candidates based on assessment of the information provided in the cover letter, CV, practical testing and interviews. The best candidates will be invited for testing and interview.
+Only candidates admitted to each successive selection phase will be contacted individually. The Delegation will not supply additional information or discuss the selection procedure. During the selection process, please do not contact the members of the Selection Committee, but address your questions and comments to the Delegation’s Administration at
+delegation-usa-vacancies@eeas.europa.eu
+.
+The successful candidate may be subject to a background check.
+Candidates who wish to lodge a complaint regarding the recruitment process may submit a written communication to the functional mailbox to which they sent the initial application. Upon receipt, the Delegation will review the matter and, where appropriate, consult Headquarters before providing a response.
+Equal Opportunities
+The European Union is committed to an equal opportunities policy for all its employees and applicants for employment. As an employer, the EU is committed to promoting gender equality, preventing discrimination on any grounds and ensuring a zero tolerance approach to any form of harassment. It actively welcomes applications from all qualified candidates from diverse backgrounds. We aim at a service which is truly representative of society, where each staff member feels respected, is able to give their best and can develop their full potential.
+If pre-selected, candidates with disabilities are invited to contact
+delegation-usa-vacancies@eeas.europa.eu
+in order to accommodate any special needs and provide assistance to ensure equality of opportunities with other candidates.
+If a candidate with a disability is selected and recruited, the EEAS is committed to appropriate measures in order to accommodate his or her special needs to the working place or working conditions in accordance with Art 4 of the Decision ADMIN(2025)13 of the Director-General for Resource Management of the European External Action Service on providing reasonable accommodation for local staff with disabilities working in Union Delegations.
+Data Protection Notice
+Pay: $134,000.00 - $147,000.00 per year
+Benefits:
+401(k)
+401(k) matching
+Dental insurance
+Flexible schedule
+Health insurance
+Paid time off
+Vision insurance
+Work Location: In person</description>
+      <guid isPermaLink="false">https://www.eeas.europa.eu/delegations/united-states-america/policy-officer-energy-global-issues-innovation-gin-section_en</guid>
+      <category>EU Institutions</category>
+      <dc:creator>European External Action Service</dc:creator>
+    <polintel:location>In person</polintel:location><polintel:descriptionSource>readability</polintel:descriptionSource></item>
+    <item>
+      <title>EEAS Vacancy: Funded traineeship for young graduates at the EU Permanent Mission to the World Trade Organization - Trade Section</title>
+      <link>https://www.eeas.europa.eu/delegations/world-trade-organization-wto/eeas-vacancy-funded-traineeship-young-graduates-eu-permanent-mission-world-trade-organization-trade_en</link>
+      <description>EEAS Vacancy: Funded traineeship for young graduates at the EU Permanent Mission to the World Trade Organization - Trade Section
+Teaser
+Are you a
+young graduate
+interested in international relations and a citizen of an EU Member State, of a candidate country which signed an accession agreement with the EU, or of Switzerland?
+Are you curious to learn more about work of a diplomatic mission and how the EU Permanent Mission represents EU interests and values in the WTO?
+Text
+We offer:
+Traineeships
+of up to 5 months
+within the EU Permanent Mission to the World Trade Organisation, subject to budget availability. The tentative start dates are March 2027 or September 2027.
+The traineeship will be part of the Head of Delegation section.
+Main tasks:
+Research and analysis relating to the legal, economic and political aspects of the WTO
+Attending internal and external meetings, conferences, etc. relating to the work of the
+Mission
+Note-taking and reporting
+Assistance with press and information activities
+Support the social media work of the Mission
+We look for:
+Qualifications or special requirements
+:
+At least a Bachelors, preferably a Masters level university degree in a discipline directly relevant to international trade, law or economics.
+Candidates must have less than one year of professional experience after their graduation at the date of signing the Traineeship agreement.
+Other traineeships or student jobs or volunteering works carried out during university or after graduation are not considered as professional experience)
+Previous experience or an otherwise demonstrated interest (e.g. academic work) in international trade.
+Excellent drafting skills in English
+Knowledge and experience with communications and social media is an asset
+How to apply?
+Candidates should apply by sending the following documents to the e-mail address
+DELEGATION-GENEVA-INTERNSHIP-WTO@eeas.europa.eu
+A detailed standard Europass curriculum vitae (
+CV
+)
+https://europa.eu/europass/en
+. CVs in other formats will not be considered
+a cover letter describing why you would qualify for this internship, including your previous experience or an otherwise demonstrated interest (e.g. academic work) in international trade
+and an
+application form
+Please mention in the subject of your e-mail
+: Funded Traineeship – WTO delegation.
+Important information to read before applying
+Before applying
+you are requested to examine the
+dedicated website
+as well as the
+general eligibility criteria
+for a paid traineeship (Article 8 of the Decision ADMIN(2017)28 – Paid traineeship).
+Each selected trainee will receive a
+monthly grant
+to cover living expenses. All costs related to travels, visa, insurance, accommodation must be borne by the trainee.
+Incomplete applications and applications from non-eligible candidates will not be considered. After the evaluation of all applications, only the shortlisted candidates will be contacted and invited for an interview. In case the selected candidates are not able to present the required documents, their application will be rejected.
+The traineeships can only be offered in compliance with the local legislation as well as the legislation of the country of origin.
+Citizens of EU Member States and of candidate countries which signed an accession agreement with the EU:
+must provide proof that they will be covered against the risk of a pandemic and the costs of repatriation;
+must hold a relevant entrance visa and / or temporary residence permit where applicable, based on the traineeship agreement, the duration of the traineeship, and in compliance with the local legislation.</description>
+      <guid isPermaLink="false">https://www.eeas.europa.eu/delegations/world-trade-organization-wto/eeas-vacancy-funded-traineeship-young-graduates-eu-permanent-mission-world-trade-organization-trade_en</guid>
+      <category>EU Institutions</category>
+      <dc:creator>European External Action Service</dc:creator>
+    <polintel:location>Switzerland</polintel:location><polintel:descriptionSource>readability</polintel:descriptionSource></item>
   </channel>
 </rss>
