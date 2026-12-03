@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-02T13:29:12Z",
+  "generated_at": "2026-12-03T09:14:55Z",
   "alerts": [
     {
       "source": "European Policy Centre",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 8,
-      "message": "European Policy Centre returned 0 jobs (was 1) for 8 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 9,
+      "message": "European Policy Centre returned 0 jobs (was 1) for 9 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "College of Europe Careers",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 50,
-      "message": "College of Europe Careers returned 0 jobs (was 1) for 50 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 51,
+      "message": "College of Europe Careers returned 0 jobs (was 1) for 51 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "IMF Careers",
