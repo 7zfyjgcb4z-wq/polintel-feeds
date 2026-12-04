@@ -47,9 +47,9 @@
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
       <title>President &amp; Chief Executive Officer</title>
-      <link>https://www.foundationlist.org/job-details/president-chief-executive-officer-11/</link>
+      <link>https://www.foundationlist.org/job-details/president-chief-executive-officer-12/</link>
       <description>Mission Statement: We provide essential services that remove barriers, strengthen families, and promote healing when children need healthcare. Purpose and Scope The President &amp;amp;amp; Chief Executive Officer (CEO) oversees a three-person managemen</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/president-chief-executive-officer-11/</guid>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/president-chief-executive-officer-12/</guid>
       <category>US NGOs &amp; Advocacy</category>
       <pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
@@ -72,15 +72,6 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:location>San</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
-    <item>
-      <title>Assistant Director, CRM Special Projects</title>
-      <link>https://www.foundationlist.org/job-details/assistant-director-crm-special-projects-2/</link>
-      <description>Hadassah is seeking an Assistant Director, CRM Special Projects to lead strategic CRM initiatives that support the organization’s operational priorities and drive improvements in systems and processes. This role will oversee CRM projects from plannin</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/assistant-director-crm-special-projects-2/</guid>
-      <category>US NGOs &amp; Advocacy</category>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Foundation List</dc:creator>
-    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
       <title>Associate Managing Director</title>
       <link>https://www.foundationlist.org/job-details/associate-managing-director-5/</link>
@@ -756,5 +747,14 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Chief Executive Officer</title>
+      <link>https://www.foundationlist.org/job-details/chief-executive-officer-125/</link>
+      <description>Chief Executive Officer Jacksonville, FL Feeding Northeast Florida (FNEFL) uses food as a catalyst to strengthen lives and communities across 12 counties. Working with more than 428 agency partners, FNEFL serves more than 101,000 neighbors each d</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/chief-executive-officer-125/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:location>Jacksonville</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
 </rss>
