@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-04T20:19:37Z",
+  "generated_at": "2026-12-05T19:53:43Z",
   "country": "southern",
-  "alerts": [],
+  "alerts": [
+    {
+      "source": "Emplois Politiques",
+      "type": "consecutive_failure",
+      "consecutive_failures": 3,
+      "message": "Emplois Politiques has failed for 3 consecutive pipeline runs."
+    }
+  ],
   "_tracking": {
     "consecutive_failures": {
-      "Emplois Politiques": 2
+      "Emplois Politiques": 3
     }
   }
 }
