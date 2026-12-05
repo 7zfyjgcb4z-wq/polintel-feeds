@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04T18:29:33Z",
+  "generated_at": "2026-12-05T18:30:03Z",
   "country": "internship_graduate",
   "alerts": [
     {
       "source": "IMF Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 12,
-      "message": "IMF Careers has failed for 12 consecutive pipeline runs."
+      "consecutive_failures": 13,
+      "message": "IMF Careers has failed for 13 consecutive pipeline runs."
     }
   ],
   "_tracking": {
     "consecutive_failures": {
       "Ipsos Careers": 0,
-      "IMF Careers": 12,
+      "IMF Careers": 13,
       "PubAffairs Networking Jobs": 0
     }
   }
