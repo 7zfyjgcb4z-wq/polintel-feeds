@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:29:03Z",
+  "generated_at": "2026-12-06T16:29:48Z",
   "country": "brussels",
   "alerts": [
     {
@@ -7,16 +7,16 @@
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 11,
-      "message": "European Policy Centre returned 0 jobs (was 1) for 11 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 12,
+      "message": "European Policy Centre returned 0 jobs (was 1) for 12 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "College of Europe Careers",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 53,
-      "message": "College of Europe Careers returned 0 jobs (was 1) for 53 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 54,
+      "message": "College of Europe Careers returned 0 jobs (was 1) for 54 consecutive run(s). Review selector or check for vacancies."
     }
   ],
   "_tracking": {
