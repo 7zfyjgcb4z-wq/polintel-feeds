@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:20:48Z",
+  "generated_at": "2026-12-06T19:53:05Z",
   "alerts": [
     {
       "source": "European Policy Centre",
@@ -32,8 +32,8 @@
     {
       "source": "Emplois Politiques",
       "type": "consecutive_failure",
-      "consecutive_failures": 3,
-      "message": "Emplois Politiques has failed for 3 consecutive pipeline runs."
+      "consecutive_failures": 4,
+      "message": "Emplois Politiques has failed for 4 consecutive pipeline runs."
     },
     {
       "source": "Policy Exchange",

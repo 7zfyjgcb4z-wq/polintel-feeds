@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T19:53:42Z",
+  "generated_at": "2026-12-06T19:53:02Z",
   "country": "dach",
   "alerts": [],
   "_tracking": {
     "consecutive_failures": {
-      "Parlamentjobs.de": 1,
+      "Parlamentjobs.de": 0,
       "Politik-Kommunikation Jobs": 0,
       "NEOS": 0
     }
