@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-05T22:35:08Z",
+  "generated_at": "2026-12-06T22:35:56Z",
   "country": "us",
   "alerts": [
     {
       "source": "House Employment Bulletin",
       "type": "upstream_stale",
       "upstream_last_bulletin": "2026-04-27",
-      "upstream_days_since_update": 222,
-      "message": "House Employment Bulletin upstream data source has not been updated in 222 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
+      "upstream_days_since_update": 223,
+      "message": "House Employment Bulletin upstream data source has not been updated in 223 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
     },
     {
       "source": "R Street Institute",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 11,
-      "message": "R Street Institute returned 0 jobs (was 1) for 11 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 12,
+      "message": "R Street Institute returned 0 jobs (was 1) for 12 consecutive run(s). Review selector or check for vacancies."
     }
   ],
   "_tracking": {
     "consecutive_failures": {
       "House Employment Bulletin": 0,
       "Political Job Hunt": 0,
-      "RAND Corporation Careers": 1,
+      "RAND Corporation Careers": 2,
       "Truman National Security Project": 0,
       "Manhattan Institute": 0,
       "CNAS": 0,
