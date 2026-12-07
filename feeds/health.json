@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T20:55:02Z",
+  "generated_at": "2026-12-07T23:25:49Z",
   "country_last_run": {
-    "brussels": "2026-12-07T20:55:02Z",
-    "internship_graduate": "2026-12-06T18:20:48Z",
-    "uk": "2026-09-29T11:12:53Z",
     "us": "2026-12-06T22:35:56Z",
-    "pan-eu": "2026-12-06T21:38:44Z",
-    "dach": "2026-12-06T19:53:02Z",
+    "brussels": "2026-12-07T20:55:02Z",
+    "internship_graduate": "2026-12-07T23:25:49Z",
     "southern": "2026-12-06T19:53:02Z",
+    "dach": "2026-12-06T19:53:02Z",
+    "pan-eu": "2026-12-06T21:38:44Z",
+    "uk": "2026-09-29T11:12:53Z",
     "benelux": "2026-12-06T19:53:04Z"
   },
   "feed_item_counts": {
@@ -30,7 +30,7 @@
     "dach-trade-associations.xml": 0,
     "internship_graduate-general.xml": 0,
     "internship_graduate-international-orgs.xml": 0,
-    "internship_graduate-public-affairs.xml": 8,
+    "internship_graduate-public-affairs.xml": 6,
     "internship_graduate-research.xml": 12,
     "internship_graduate-us-campaigns.xml": 0,
     "internship_graduate-us-congress.xml": 0,
@@ -81,71 +81,7 @@
       "count": 53
     },
     {
-      "feed": "southern-public-affairs.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "southern-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-general.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "southern-political-parties.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "dach-trade-associations.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "benelux-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
       "feed": "southern-trade-associations.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-us-fellowships.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "pan-eu-eu-affairs.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-us-congress.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-us-campaigns.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "dach-foundations.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "cee-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "dach-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "benelux-national-politics.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "nordics-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "uk-trade-associations.xml",
       "type": "no_sources"
     },
     {
@@ -153,11 +89,75 @@
       "type": "no_sources"
     },
     {
+      "feed": "southern-think-tanks.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "internship_graduate-us-congress.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "dach-foundations.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "southern-public-affairs.xml",
+      "type": "no_sources"
+    },
+    {
       "feed": "cee-national-politics.xml",
       "type": "no_sources"
     },
     {
+      "feed": "internship_graduate-general.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "uk-trade-associations.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "pan-eu-eu-affairs.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "dach-trade-associations.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "internship_graduate-us-campaigns.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "nordics-think-tanks.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "southern-political-parties.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "internship_graduate-us-fellowships.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "benelux-think-tanks.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "benelux-national-politics.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "dach-think-tanks.xml",
+      "type": "no_sources"
+    },
+    {
       "feed": "brussels-ngos.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "cee-think-tanks.xml",
       "type": "no_sources"
     }
   ],
@@ -775,7 +775,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 609,
+      "consecutive_zero_runs": 610,
       "status": "dead"
     },
     {
@@ -1281,7 +1281,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 799,
+      "consecutive_zero_runs": 800,
       "status": "dead"
     },
     {
@@ -1303,7 +1303,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 619,
+      "consecutive_zero_runs": 620,
       "status": "dead"
     },
     {
@@ -1567,7 +1567,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 799,
+      "consecutive_zero_runs": 800,
       "status": "dead"
     },
     {
@@ -1633,7 +1633,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 619,
+      "consecutive_zero_runs": 620,
       "status": "dead"
     },
     {
@@ -1875,7 +1875,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 609,
+      "consecutive_zero_runs": 610,
       "status": "dead"
     },
     {
@@ -2337,7 +2337,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 609,
+      "consecutive_zero_runs": 610,
       "status": "dead"
     },
     {
@@ -2381,7 +2381,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 799,
+      "consecutive_zero_runs": 800,
       "status": "dead"
     },
     {
@@ -2447,7 +2447,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 799,
+      "consecutive_zero_runs": 800,
       "status": "dead"
     },
     {
@@ -2645,7 +2645,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 799,
+      "consecutive_zero_runs": 800,
       "status": "dead"
     },
     {
@@ -2887,7 +2887,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 799,
+      "consecutive_zero_runs": 800,
       "status": "dead"
     },
     {
@@ -3129,7 +3129,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 798,
+      "consecutive_zero_runs": 799,
       "status": "dead"
     },
     {
@@ -3305,7 +3305,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": 8.19,
       "stub_share": null,
-      "consecutive_zero_runs": 109,
+      "consecutive_zero_runs": 110,
       "status": "dead"
     },
     {
@@ -3547,7 +3547,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 487,
+      "consecutive_zero_runs": 488,
       "status": "dead"
     },
     {
@@ -3742,7 +3742,7 @@
       "active_rows": 246,
       "new_7d": 60,
       "new_28d": 279,
-      "new_prev_28d": 124,
+      "new_prev_28d": 120,
       "median_lifetime_days": 6.56,
       "stub_share": 0.0447,
       "consecutive_zero_runs": 0,
@@ -3808,7 +3808,7 @@
       "active_rows": 26,
       "new_7d": 2,
       "new_28d": 7,
-      "new_prev_28d": 7,
+      "new_prev_28d": 6,
       "median_lifetime_days": 22.09,
       "stub_share": null,
       "consecutive_zero_runs": 0,
@@ -3877,7 +3877,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 790,
+      "consecutive_zero_runs": 791,
       "status": "dead"
     },
     {
@@ -3899,7 +3899,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 790,
+      "consecutive_zero_runs": 791,
       "status": "dead"
     },
     {
@@ -3921,7 +3921,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 790,
+      "consecutive_zero_runs": 791,
       "status": "dead"
     },
     {
@@ -3965,7 +3965,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 790,
+      "consecutive_zero_runs": 791,
       "status": "dead"
     },
     {
@@ -3987,7 +3987,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 790,
+      "consecutive_zero_runs": 791,
       "status": "dead"
     },
     {
@@ -4006,7 +4006,7 @@
       "active_rows": 872,
       "new_7d": 100,
       "new_28d": 405,
-      "new_prev_28d": 361,
+      "new_prev_28d": 340,
       "median_lifetime_days": 16.0,
       "stub_share": null,
       "consecutive_zero_runs": 0,
@@ -4028,7 +4028,7 @@
       "active_rows": 81,
       "new_7d": 7,
       "new_28d": 35,
-      "new_prev_28d": 49,
+      "new_prev_28d": 48,
       "median_lifetime_days": 17.99,
       "stub_share": null,
       "consecutive_zero_runs": 0,
@@ -4163,7 +4163,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 790,
+      "consecutive_zero_runs": 791,
       "status": "dead"
     },
     {
@@ -4405,7 +4405,7 @@
       "new_prev_28d": 2,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 101,
+      "consecutive_zero_runs": 102,
       "status": "dead"
     },
     {
@@ -4644,7 +4644,7 @@
       "active_rows": 6,
       "new_7d": 1,
       "new_28d": 1,
-      "new_prev_28d": 3,
+      "new_prev_28d": 2,
       "median_lifetime_days": 1.98,
       "stub_share": null,
       "consecutive_zero_runs": 0,
@@ -5941,9 +5941,9 @@
       "last_error": null,
       "active_rows": 1112,
       "new_7d": 169,
-      "new_28d": 659,
-      "new_prev_28d": 628,
-      "median_lifetime_days": 7.96,
+      "new_28d": 638,
+      "new_prev_28d": 620,
+      "median_lifetime_days": 7.54,
       "stub_share": null,
       "consecutive_zero_runs": 0,
       "status": "healthy"
@@ -6007,8 +6007,8 @@
       "last_error": null,
       "active_rows": 2,
       "new_7d": 21,
-      "new_28d": 123,
-      "new_prev_28d": 101,
+      "new_28d": 121,
+      "new_prev_28d": 102,
       "median_lifetime_days": 11.98,
       "stub_share": null,
       "consecutive_zero_runs": 0,
@@ -6065,10 +6065,10 @@
       "feed": "internship_graduate-public-affairs.xml",
       "scraper_tier": "selector",
       "enabled": true,
-      "last_run_at": "2026-12-06T18:20:48Z",
-      "last_success_at": "2026-12-06T18:20:48Z",
-      "last_run_new": 8,
-      "last_run_found": 8,
+      "last_run_at": "2026-12-07T23:25:49Z",
+      "last_success_at": "2026-12-07T23:25:49Z",
+      "last_run_new": 6,
+      "last_run_found": 6,
       "last_run_failed": false,
       "last_error": null,
       "active_rows": null,
@@ -6087,7 +6087,7 @@
       "feed": "internship_graduate-us-campaigns.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6109,7 +6109,7 @@
       "feed": "internship_graduate-us-congress.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6131,7 +6131,7 @@
       "feed": "internship_graduate-us-campaigns.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6153,7 +6153,7 @@
       "feed": "internship_graduate-general.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6175,7 +6175,7 @@
       "feed": "internship_graduate-public-affairs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6197,8 +6197,8 @@
       "feed": "internship_graduate-research.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-12-06T18:20:48Z",
-      "last_success_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
+      "last_success_at": "2026-12-07T23:25:49Z",
       "last_run_new": 12,
       "last_run_found": 12,
       "last_run_failed": false,
@@ -6219,7 +6219,7 @@
       "feed": "internship_graduate-international-orgs.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": "2026-11-21T17:00:17Z",
       "last_run_new": 0,
       "last_run_found": 0,
@@ -6241,7 +6241,7 @@
       "feed": "internship_graduate-research.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6263,7 +6263,7 @@
       "feed": "internship_graduate-research.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6285,7 +6285,7 @@
       "feed": "internship_graduate-research.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6307,7 +6307,7 @@
       "feed": "internship_graduate-research.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6329,7 +6329,7 @@
       "feed": "internship_graduate-public-affairs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6351,7 +6351,7 @@
       "feed": "internship_graduate-public-affairs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6373,7 +6373,7 @@
       "feed": "internship_graduate-public-affairs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6395,7 +6395,7 @@
       "feed": "internship_graduate-us-fellowships.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -6417,7 +6417,7 @@
       "feed": "internship_graduate-us-fellowships.xml",
       "scraper_tier": "selector",
       "enabled": false,
-      "last_run_at": "2026-12-06T18:20:48Z",
+      "last_run_at": "2026-12-07T23:25:49Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
