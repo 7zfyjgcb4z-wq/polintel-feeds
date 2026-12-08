@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Director of Development</title>
       <link>https://www.foundationlist.org/job-details/director-of-development-29-292/</link>
@@ -20,9 +20,9 @@
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
       <title>Executive Director</title>
-      <link>https://www.foundationlist.org/job-details/executive-director-402-522/</link>
+      <link>https://www.foundationlist.org/job-details/executive-director-402-521/</link>
       <description>Executive Director 50 Mile March Foundation Bellevue, Nebraska The Moran Company [https://morancompany.com/] is pleased to partner with the 50 MileMarch Foundation to recruit the organization's Executive Director. The 50 Mile March Foundation</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/executive-director-402-522/</guid>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/executive-director-402-521/</guid>
       <category>US NGOs &amp; Advocacy</category>
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
@@ -225,15 +225,6 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
-    <item>
-      <title>Manager of Personal Giving - Dallas Metroplex</title>
-      <link>https://www.foundationlist.org/job-details/manager-of-personal-giving-dallas-metroplex/</link>
-      <description>Leader Dogs for the Blind, an international organization based in Rochester Hills, Michigan, has been empowering individuals who are blind or have low vision for over 87 years. We provide comprehensive guide dog services and orientation and mobility</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/manager-of-personal-giving-dallas-metroplex/</guid>
-      <category>US NGOs &amp; Advocacy</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Foundation List</dc:creator>
-    <polintel:location>Rochester</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
       <title>Associate Vice President, Major Gifts</title>
       <link>https://www.foundationlist.org/job-details/associate-vice-president-major-gifts/</link>
@@ -747,5 +738,14 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:location>Jacksonville</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Coordinated Entry Services Manager</title>
+      <link>https://www.foundationlist.org/job-details/coordinated-entry-services-manager/</link>
+      <description>East Oakland Community Project (EOCP) Job Description Title: Coordinated Entry Services Manager Reports to: Director of Rapid Rehousing at Crossroads FLSA Status: Exempt Salary: $70,000 - $75,000 Directly Leads: 5 FTEs: Senior Housing</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/coordinated-entry-services-manager/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
 </rss>
