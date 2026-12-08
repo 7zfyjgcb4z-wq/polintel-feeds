@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-08T01:17:33Z",
+  "last_run": "2026-12-08T23:07:30Z",
   "country": "benelux",
   "total_active_jobs": 13,
   "new_jobs_found": 0,
@@ -17,8 +17,8 @@
       "name": "VVD",
       "scraper_type": "rss_feed",
       "status": "success",
-      "jobs_found": 3,
-      "jobs_after_relevance_filter": 3,
+      "jobs_found": 4,
+      "jobs_after_relevance_filter": 4,
       "descriptions_enriched": 0,
       "duration_seconds": 0.7,
       "notes": "Descriptions already substantive \u2014 enrichment skipped"
