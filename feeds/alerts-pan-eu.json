@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-08T03:22:58Z",
+  "generated_at": "2026-12-09T00:33:44Z",
   "country": "pan-eu",
   "alerts": [
     {
       "source": "WTO Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 21,
-      "message": "WTO Careers has failed for 21 consecutive pipeline runs."
+      "consecutive_failures": 22,
+      "message": "WTO Careers has failed for 22 consecutive pipeline runs."
     }
   ],
   "_tracking": {
     "consecutive_failures": {
       "World Bank Careers": 0,
       "OECD Careers": 0,
-      "WTO Careers": 21,
+      "WTO Careers": 22,
       "UN Job Feed": 0
     }
   }
