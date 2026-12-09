@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:33:44Z",
+  "generated_at": "2026-12-09T01:37:25Z",
   "alerts": [
     {
       "source": "European Policy Centre",
@@ -43,22 +43,16 @@
       "source": "House Employment Bulletin",
       "type": "upstream_stale",
       "upstream_last_bulletin": "2026-04-27",
-      "upstream_days_since_update": 225,
-      "message": "House Employment Bulletin upstream data source has not been updated in 225 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
-    },
-    {
-      "source": "RAND Corporation Careers",
-      "type": "consecutive_failure",
-      "consecutive_failures": 3,
-      "message": "RAND Corporation Careers has failed for 3 consecutive pipeline runs."
+      "upstream_days_since_update": 226,
+      "message": "House Employment Bulletin upstream data source has not been updated in 226 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
     },
     {
       "source": "R Street Institute",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 13,
-      "message": "R Street Institute returned 0 jobs (was 1) for 13 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 14,
+      "message": "R Street Institute returned 0 jobs (was 1) for 14 consecutive run(s). Review selector or check for vacancies."
     }
   ]
 }
