@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Director of Development</title>
       <link>https://www.foundationlist.org/job-details/director-of-development-29-292/</link>
@@ -20,9 +20,9 @@
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
     <item>
       <title>Executive Director</title>
-      <link>https://www.foundationlist.org/job-details/executive-director-402-521/</link>
+      <link>https://www.foundationlist.org/job-details/executive-director-402-522/</link>
       <description>Executive Director 50 Mile March Foundation Bellevue, Nebraska The Moran Company [https://morancompany.com/] is pleased to partner with the 50 MileMarch Foundation to recruit the organization's Executive Director. The 50 Mile March Foundation</description>
-      <guid isPermaLink="false">https://www.foundationlist.org/job-details/executive-director-402-521/</guid>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/executive-director-402-522/</guid>
       <category>US NGOs &amp; Advocacy</category>
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
@@ -718,6 +718,24 @@
       <guid isPermaLink="false">https://www.foundationlist.org/job-details/coordinated-entry-services-manager/</guid>
       <category>US NGOs &amp; Advocacy</category>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Major Gifts Specialist</title>
+      <link>https://www.foundationlist.org/job-details/major-gifts-specialist/</link>
+      <description>POSITION REPORTS TO: Director, Leadership Giving POSITION MANAGES: None POSITION LOCATION: Hybrid (will require days onsite and allow telework) POSITION SUMMARY: Wolf Trap Foundation for the Performing Arts seeks a s</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/major-gifts-specialist/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Research Scientist, Metabolic and Systemic Disorders</title>
+      <link>https://www.foundationlist.org/job-details/research-scientist-metabolic-and-systemic-disorders/</link>
+      <description>About RTW Foundation (RTWF) RTW Foundation (RTWF) was founded in 2018 as the philanthropic arm of RTW Investments, LP, a biotech investment firm. RTWF has three major focuses: advancing ultra-rare disease research, improving health equity in New Y</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/research-scientist-metabolic-and-systemic-disorders/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
