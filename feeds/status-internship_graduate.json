@@ -1,17 +1,19 @@
 {
-  "last_run": "2026-12-08T21:37:36Z",
+  "last_run": "2026-12-10T00:24:44Z",
   "country": "internship_graduate",
-  "total_active_jobs": 19,
-  "new_jobs_found": 19,
+  "total_active_jobs": 16,
+  "new_jobs_found": 16,
   "sources_checked": 3,
-  "sources_succeeded": 3,
-  "sources_failed": 0,
+  "sources_succeeded": 2,
+  "sources_failed": 1,
   "sources_disabled": 14,
   "relevance_filtered": 0,
-  "descriptions_enriched": 6,
+  "descriptions_enriched": 5,
   "feeds_generated": 7,
-  "run_duration_seconds": 40.7,
-  "failed_sources": [],
+  "run_duration_seconds": 41.2,
+  "failed_sources": [
+    "IMF Careers"
+  ],
   "per_source": [
     {
       "name": "Ipsos Careers",
@@ -20,27 +22,27 @@
       "jobs_found": 11,
       "jobs_after_relevance_filter": 11,
       "descriptions_enriched": 0,
-      "duration_seconds": 31.9,
+      "duration_seconds": 32.5,
       "notes": "Descriptions already substantive \u2014 enrichment skipped"
     },
     {
       "name": "IMF Careers",
       "scraper_type": "ats_auto",
-      "status": "success",
-      "jobs_found": 2,
-      "jobs_after_relevance_filter": 2,
+      "status": "failed",
+      "jobs_found": 0,
+      "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 8.8,
-      "notes": "Descriptions already substantive \u2014 enrichment skipped"
+      "duration_seconds": 0.1,
+      "notes": "Client error '429 Too Many Requests' for url 'https://imf.wd5.myworkdayjobs.com/wday/cxs/imf/IMF/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     },
     {
       "name": "PubAffairs Networking Jobs",
       "scraper_type": "selector",
       "status": "success",
-      "jobs_found": 6,
-      "jobs_after_relevance_filter": 6,
-      "descriptions_enriched": 6,
-      "duration_seconds": 1.0
+      "jobs_found": 5,
+      "jobs_after_relevance_filter": 5,
+      "descriptions_enriched": 5,
+      "duration_seconds": 0.8
     }
   ]
 }
