@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T05:18:34Z",
+  "generated_at": "2026-12-11T06:59:07Z",
   "country_last_run": {
     "brussels": "2026-12-11T00:25:51Z",
     "internship_graduate": "2026-12-11T02:56:31Z",
     "uk": "2026-09-29T11:12:53Z",
     "us": "2026-12-10T06:04:10Z",
-    "pan-eu": "2026-12-10T04:56:06Z",
+    "pan-eu": "2026-12-11T06:59:07Z",
     "dach": "2026-12-11T05:18:27Z",
     "southern": "2026-12-11T05:18:31Z",
     "benelux": "2026-12-11T05:18:33Z"
@@ -38,7 +38,7 @@
     "nordics-national-politics.xml": 0,
     "nordics-think-tanks.xml": 0,
     "pan-eu-eu-affairs.xml": 0,
-    "pan-eu-international-orgs.xml": 1177,
+    "pan-eu-international-orgs.xml": 1184,
     "southern-national-politics.xml": 4,
     "southern-political-parties.xml": 0,
     "southern-public-affairs.xml": 0,
@@ -81,27 +81,27 @@
       "count": 53
     },
     {
-      "feed": "southern-think-tanks.xml",
+      "feed": "cee-think-tanks.xml",
       "type": "no_sources"
     },
     {
-      "feed": "southern-political-parties.xml",
+      "feed": "southern-trade-associations.xml",
       "type": "no_sources"
     },
     {
-      "feed": "dach-trade-associations.xml",
+      "feed": "internship_graduate-us-congress.xml",
       "type": "no_sources"
     },
     {
-      "feed": "benelux-national-politics.xml",
+      "feed": "dach-think-tanks.xml",
       "type": "no_sources"
     },
     {
-      "feed": "nordics-think-tanks.xml",
+      "feed": "internship_graduate-general.xml",
       "type": "no_sources"
     },
     {
-      "feed": "brussels-ngos.xml",
+      "feed": "nordics-national-politics.xml",
       "type": "no_sources"
     },
     {
@@ -109,11 +109,39 @@
       "type": "no_sources"
     },
     {
+      "feed": "cee-national-politics.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "brussels-ngos.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "dach-foundations.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "nordics-think-tanks.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "southern-think-tanks.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "benelux-national-politics.xml",
+      "type": "no_sources"
+    },
+    {
+      "feed": "southern-political-parties.xml",
+      "type": "no_sources"
+    },
+    {
       "feed": "benelux-think-tanks.xml",
       "type": "no_sources"
     },
     {
-      "feed": "cee-national-politics.xml",
+      "feed": "internship_graduate-us-fellowships.xml",
       "type": "no_sources"
     },
     {
@@ -125,39 +153,11 @@
       "type": "no_sources"
     },
     {
-      "feed": "cee-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-general.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "dach-foundations.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "dach-think-tanks.xml",
-      "type": "no_sources"
-    },
-    {
       "feed": "internship_graduate-us-campaigns.xml",
       "type": "no_sources"
     },
     {
-      "feed": "nordics-national-politics.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "southern-trade-associations.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-us-fellowships.xml",
-      "type": "no_sources"
-    },
-    {
-      "feed": "internship_graduate-us-congress.xml",
+      "feed": "dach-trade-associations.xml",
       "type": "no_sources"
     }
   ],
@@ -775,7 +775,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 642,
+      "consecutive_zero_runs": 643,
       "status": "dead"
     },
     {
@@ -1281,7 +1281,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 832,
+      "consecutive_zero_runs": 833,
       "status": "dead"
     },
     {
@@ -1303,7 +1303,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 652,
+      "consecutive_zero_runs": 653,
       "status": "dead"
     },
     {
@@ -1567,7 +1567,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 832,
+      "consecutive_zero_runs": 833,
       "status": "dead"
     },
     {
@@ -1633,7 +1633,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 652,
+      "consecutive_zero_runs": 653,
       "status": "dead"
     },
     {
@@ -1875,7 +1875,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 642,
+      "consecutive_zero_runs": 643,
       "status": "dead"
     },
     {
@@ -2337,7 +2337,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 642,
+      "consecutive_zero_runs": 643,
       "status": "dead"
     },
     {
@@ -2381,7 +2381,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 832,
+      "consecutive_zero_runs": 833,
       "status": "dead"
     },
     {
@@ -2447,7 +2447,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 832,
+      "consecutive_zero_runs": 833,
       "status": "dead"
     },
     {
@@ -2645,7 +2645,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 832,
+      "consecutive_zero_runs": 833,
       "status": "dead"
     },
     {
@@ -2887,7 +2887,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 832,
+      "consecutive_zero_runs": 833,
       "status": "dead"
     },
     {
@@ -3129,7 +3129,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 831,
+      "consecutive_zero_runs": 832,
       "status": "dead"
     },
     {
@@ -3305,7 +3305,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": 8.19,
       "stub_share": null,
-      "consecutive_zero_runs": 142,
+      "consecutive_zero_runs": 143,
       "status": "dead"
     },
     {
@@ -3547,7 +3547,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 520,
+      "consecutive_zero_runs": 521,
       "status": "dead"
     },
     {
@@ -3877,7 +3877,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 823,
+      "consecutive_zero_runs": 824,
       "status": "dead"
     },
     {
@@ -3899,7 +3899,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 823,
+      "consecutive_zero_runs": 824,
       "status": "dead"
     },
     {
@@ -3921,7 +3921,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 823,
+      "consecutive_zero_runs": 824,
       "status": "dead"
     },
     {
@@ -3965,7 +3965,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 823,
+      "consecutive_zero_runs": 824,
       "status": "dead"
     },
     {
@@ -3987,7 +3987,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 823,
+      "consecutive_zero_runs": 824,
       "status": "dead"
     },
     {
@@ -4163,7 +4163,7 @@
       "new_prev_28d": null,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 823,
+      "consecutive_zero_runs": 824,
       "status": "dead"
     },
     {
@@ -4405,7 +4405,7 @@
       "new_prev_28d": 2,
       "median_lifetime_days": null,
       "stub_share": null,
-      "consecutive_zero_runs": 134,
+      "consecutive_zero_runs": 135,
       "status": "dead"
     },
     {
@@ -5889,7 +5889,7 @@
       "feed": "pan-eu-eu-affairs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-10T04:56:06Z",
+      "last_run_at": "2026-12-11T06:59:07Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -5911,7 +5911,7 @@
       "feed": "pan-eu-eu-affairs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-10T04:56:06Z",
+      "last_run_at": "2026-12-11T06:59:07Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -5933,17 +5933,17 @@
       "feed": "pan-eu-international-orgs.xml",
       "scraper_tier": "rss_feed",
       "enabled": true,
-      "last_run_at": "2026-12-10T04:56:06Z",
-      "last_success_at": "2026-12-10T04:56:06Z",
-      "last_run_new": 460,
-      "last_run_found": 460,
+      "last_run_at": "2026-12-11T06:59:07Z",
+      "last_success_at": "2026-12-11T06:59:07Z",
+      "last_run_new": 426,
+      "last_run_found": 426,
       "last_run_failed": false,
       "last_error": null,
-      "active_rows": 1128,
-      "new_7d": 153,
-      "new_28d": 634,
+      "active_rows": 1163,
+      "new_7d": 188,
+      "new_28d": 669,
       "new_prev_28d": 639,
-      "median_lifetime_days": 7.12,
+      "median_lifetime_days": 7.54,
       "stub_share": null,
       "consecutive_zero_runs": 0,
       "status": "healthy"
@@ -5955,7 +5955,7 @@
       "feed": "pan-eu-international-orgs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-10T04:56:06Z",
+      "last_run_at": "2026-12-11T06:59:07Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -5977,7 +5977,7 @@
       "feed": "pan-eu-international-orgs.xml",
       "scraper_tier": "ats_auto",
       "enabled": false,
-      "last_run_at": "2026-12-10T04:56:06Z",
+      "last_run_at": "2026-12-11T06:59:07Z",
       "last_success_at": null,
       "last_run_new": null,
       "last_run_found": null,
@@ -5999,17 +5999,17 @@
       "feed": "pan-eu-international-orgs.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-12-10T04:56:06Z",
-      "last_success_at": "2026-12-10T04:56:06Z",
-      "last_run_new": 59,
-      "last_run_found": 59,
+      "last_run_at": "2026-12-11T06:59:07Z",
+      "last_success_at": "2026-12-11T06:59:07Z",
+      "last_run_new": 62,
+      "last_run_found": 62,
       "last_run_failed": false,
       "last_error": null,
       "active_rows": 1,
-      "new_7d": 29,
-      "new_28d": 132,
+      "new_7d": 36,
+      "new_28d": 139,
       "new_prev_28d": 100,
-      "median_lifetime_days": 11.98,
+      "median_lifetime_days": 10.1,
       "stub_share": null,
       "consecutive_zero_runs": 0,
       "status": "healthy"
@@ -6021,8 +6021,8 @@
       "feed": "pan-eu-international-orgs.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-12-10T04:56:06Z",
-      "last_success_at": "2026-12-10T04:56:06Z",
+      "last_run_at": "2026-12-11T06:59:07Z",
+      "last_success_at": "2026-12-11T06:59:07Z",
       "last_run_new": 24,
       "last_run_found": 24,
       "last_run_failed": false,
@@ -6031,7 +6031,7 @@
       "new_7d": 4,
       "new_28d": 21,
       "new_prev_28d": 21,
-      "median_lifetime_days": 15.23,
+      "median_lifetime_days": 16.32,
       "stub_share": null,
       "consecutive_zero_runs": 0,
       "status": "healthy"
@@ -6043,7 +6043,7 @@
       "feed": "pan-eu-international-orgs.xml",
       "scraper_tier": "ats_auto",
       "enabled": true,
-      "last_run_at": "2026-12-10T04:56:06Z",
+      "last_run_at": "2026-12-11T06:59:07Z",
       "last_success_at": "2026-11-15T19:36:06Z",
       "last_run_new": 0,
       "last_run_found": 0,
