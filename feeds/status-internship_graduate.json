@@ -1,48 +1,46 @@
 {
-  "last_run": "2026-12-11T02:56:31Z",
+  "last_run": "2026-12-12T02:57:02Z",
   "country": "internship_graduate",
-  "total_active_jobs": 15,
-  "new_jobs_found": 15,
+  "total_active_jobs": 21,
+  "new_jobs_found": 21,
   "sources_checked": 3,
-  "sources_succeeded": 2,
-  "sources_failed": 1,
+  "sources_succeeded": 3,
+  "sources_failed": 0,
   "sources_disabled": 14,
   "relevance_filtered": 0,
-  "descriptions_enriched": 4,
+  "descriptions_enriched": 6,
   "feeds_generated": 7,
-  "run_duration_seconds": 39.1,
-  "failed_sources": [
-    "IMF Careers"
-  ],
+  "run_duration_seconds": 47.7,
+  "failed_sources": [],
   "per_source": [
     {
       "name": "Ipsos Careers",
       "scraper_type": "ats_auto",
       "status": "success",
-      "jobs_found": 11,
-      "jobs_after_relevance_filter": 11,
+      "jobs_found": 12,
+      "jobs_after_relevance_filter": 12,
       "descriptions_enriched": 0,
-      "duration_seconds": 30.7,
+      "duration_seconds": 37.9,
       "notes": "Descriptions already substantive \u2014 enrichment skipped"
     },
     {
       "name": "IMF Careers",
       "scraper_type": "ats_auto",
-      "status": "failed",
-      "jobs_found": 0,
-      "jobs_after_relevance_filter": 0,
+      "status": "success",
+      "jobs_found": 3,
+      "jobs_after_relevance_filter": 3,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.1,
-      "notes": "Client error '429 Too Many Requests' for url 'https://imf.wd5.myworkdayjobs.com/wday/cxs/imf/IMF/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "duration_seconds": 17.0,
+      "notes": "Descriptions already substantive \u2014 enrichment skipped"
     },
     {
       "name": "PubAffairs Networking Jobs",
       "scraper_type": "selector",
       "status": "success",
-      "jobs_found": 4,
-      "jobs_after_relevance_filter": 4,
-      "descriptions_enriched": 4,
-      "duration_seconds": 0.6
+      "jobs_found": 6,
+      "jobs_after_relevance_filter": 6,
+      "descriptions_enriched": 6,
+      "duration_seconds": 1.4
     }
   ]
 }
