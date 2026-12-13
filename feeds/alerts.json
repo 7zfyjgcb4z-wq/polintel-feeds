@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:56:47Z",
+  "generated_at": "2026-12-13T05:31:47Z",
   "alerts": [
     {
       "source": "European Policy Centre",
@@ -18,10 +18,18 @@
       "message": "College of Europe Careers returned 0 jobs (was 1) for 60 consecutive run(s). Review selector or check for vacancies."
     },
     {
+      "source": "World Bank Careers",
+      "type": "zero_result_after_success",
+      "previous_count": 62,
+      "current_count": 0,
+      "consecutive_zeros": 1,
+      "message": "World Bank Careers returned 0 jobs after previously returning 62. May be broken selector, site redesign, or no current vacancies."
+    },
+    {
       "source": "WTO Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 25,
-      "message": "WTO Careers has failed for 25 consecutive pipeline runs."
+      "consecutive_failures": 26,
+      "message": "WTO Careers has failed for 26 consecutive pipeline runs."
     },
     {
       "source": "Policy Exchange",
