@@ -1,27 +1,19 @@
 {
-  "generated_at": "2026-12-13T05:31:47Z",
+  "generated_at": "2026-12-14T04:52:02Z",
   "country": "pan-eu",
   "alerts": [
     {
-      "source": "World Bank Careers",
-      "type": "zero_result_after_success",
-      "previous_count": 62,
-      "current_count": 0,
-      "consecutive_zeros": 1,
-      "message": "World Bank Careers returned 0 jobs after previously returning 62. May be broken selector, site redesign, or no current vacancies."
-    },
-    {
       "source": "WTO Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 26,
-      "message": "WTO Careers has failed for 26 consecutive pipeline runs."
+      "consecutive_failures": 27,
+      "message": "WTO Careers has failed for 27 consecutive pipeline runs."
     }
   ],
   "_tracking": {
     "consecutive_failures": {
       "World Bank Careers": 0,
       "OECD Careers": 0,
-      "WTO Careers": 26,
+      "WTO Careers": 27,
       "UN Job Feed": 0
     }
   }
