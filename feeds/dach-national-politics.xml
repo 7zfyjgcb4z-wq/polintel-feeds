@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>109 Politik-Jobs aus über 1.000 Datenquellen</title>
       <link>https://parlamentjobs.de/plus/plan-auswahl/</link>
@@ -246,5 +246,106 @@ Bewerbungsgespräche werden im Januar 2027 stattfinden.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>SPD-Parteivorstand</dc:creator>
     <polintel:location>Berlin</polintel:location><polintel:closingDate>2026-12-15</polintel:closingDate><polintel:descriptionSource>readability</polintel:descriptionSource></item>
+    <item>
+      <title>Mitarbeiter:in für Finanzen</title>
+      <link>https://parlamentjobs.de/job/mitarbeiterin-fuer-finanzen/</link>
+      <description>Der Bundessprecher:innenrat veröffentlicht folgende Stellenausschreibung:
+Die Linksjugend [‘solid] sucht zum 1. Februar 2027 eine:n Mitarbeiter:in für Finanzen.
+Wir bieten:
+verantwortungsvolle Arbeit in einem jungen, kleinen Team
+Beschäftigung mit flexiblen Arbeitszeiten und der Möglichkeit der teilweisen Arbeit im Home Office
+Vergütung in Anlehnung an den Tarifvertrag der Partei Die Linke
+Deine Aufgaben sind:
+Prüfung der Eingangsrechnungen und Erstattungsanträge
+Finanzbuchhaltung einschließlich Kreditoren- und Debitorenbuchhaltung sowie Bank- und Kassenbuchhaltung im SKR 42
+Durchführung und Überwachung Zahlungsverkehr
+Erstellung der Haushaltsübersichten
+Zuarbeit Lohnbuchhaltung und Führen der Personalakten
+Verwaltung der Mitgliedsbeiträge
+Erstellung des Jahresabschlusses und Kontakt mit dem Steuerbüro
+Beantragung und Abrechnung von Drittmitteln (BMBFSFJ, BMFTR, Partei)
+Unterstützung der Landesverbände in finanziellen Fragen
+Zusammenarbeit mit dem SDS (Studierendenverband) in finanziellen Fragen
+Unterstützung der Schatzmeisterei bei Finanzplanung und Haushaltsplanung
+Allgemeine Unterstützung der Geschäftsführung und anderer Arbeitsbereiche der Bundesgeschäftsstelle
+Einsatz bei Großveranstaltungen, insb. Bundeskongress und Sommercamp
+Dein Profil:
+Du arbeitest selbstständig und eigenverantwortlich
+Du hast eine abgeschlossene kaufmännische Ausbildung oder ein abgeschlossenes Wirtschaftsstudium (oder gleichwertige Ausbildung oder Qualifizierung)
+Du hast Erfahrung im Bereich der Finanzbuchhaltung und Anwendung doppelter Buchführung sowie Kenntnis der dafür geltenden Regeln
+Du bist sicher im Umgang mit MS Excel
+Du besitzt Erfahrungen im Umgang mit Lexware professional, StarMoney Business und CiviCRM oder hast die Bereitschaft dich intensiv einzuarbeiten
+Du hast eine selbstständige, sorgfältige und strukturierte Arbeitsweise sowie ein hohes Maß an Verantwortungsbewusstsein und Diskretion
+Du identifizierst dich mit den Grundwerten der Linksjugend [‘solid] und hast Kenntnisse über die Strukturen und politischen Inhalte
+Du besitzt einen Führerschein der Klasse B und bringst die Bereitschaft mit, auch mal einen Transporter zu fahren (von Vorteil, keine zwingende Voraussetzung)
+Der Stundenumfang der Stelle beläuft sich auf 30 Stunden die Woche. Der Arbeitsort ist Berlin.
+Der Arbeitsvertrag wird auf voraussichtlich 3 bis 5 Jahre befristet. (nach Absprache)
+Bewerbungen von Frauen, inter Personen, nichtbinären Menschen, trans Menschen und agender Personen sind ausdrücklich erwünscht und werden bei gleicher Eignung, Befähigung und fachlicher Leistung bevorzugt behandelt. Gleiches gilt für Bewerbungen von Menschen mit Migrationshintergrund.
+Die Linksjugend [‘solid] fühlt sich der Gleichstellung von Beschäftigten mit Behinderungen und Beschäftigten ohne Behinderungen besonderer Weise verpflichtet und begrüßt deshalb Bewerbungen von Menschen mit Behinderung. Diese Bewerber:innen werden nach Maßgabe des SGB IX bei gleicher Eignung, Befähigung und fachlicher Leistung bevorzugt berücksichtigt.
+Bewerbungen werden bis zum 3. Januar 2027 ausschließlich digital erbeten an
+bewerbung@linksjugend-solid.de
+(einseitiges Bewerbungsschreiben, Lebenslauf und ggf. Arbeitszeugnisse in einer PDF-Datei).
+Die Bewerbungsgespräche werden voraussichtlich in KW02 geführt.
+Bei Rückfragen zu den genauen Aufgabenbereichen kannst du uns gerne kontaktieren.</description>
+      <guid isPermaLink="false">https://parlamentjobs.de/job/mitarbeiterin-fuer-finanzen/</guid>
+      <category>National Politics</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>linksjugend ['solid]</dc:creator>
+    <polintel:location>Berlin</polintel:location><polintel:closingDate>2027-01-03</polintel:closingDate><polintel:descriptionSource>readability</polintel:descriptionSource></item>
+    <item>
+      <title>Referent*in (w/m/d) IT-Management</title>
+      <link>https://parlamentjobs.de/job/referentin-w-m-d-it-management/</link>
+      <description>Der SPD-Parteivorstand besetzt zum nächstmöglichen Zeitpunkt im Referat IT-Stabsstelle, befristet bis 31.12.2029, zwei Stellen als
+Referent*in (w/m/d) IT-Management
+Dienstort ist das Willy-Brandt-Haus in Berlin. Die Anstellung erfolgt in Vollzeit.
+Die Mission:
+Die SPD baut ihre digitale Infrastruktur neu auf. Aus vielen gewachsenen Einzelanwendungen entsteht ein IT-Ökosystem: Eine zentrale Plattform für Personen- und Mitgliederdaten bildet den Kern, darum herum arbeiten Portale, Apps und Fachanwendungen zusammen. Mitglieder, Ehrenamtliche und Hauptamtliche vom Ortsverein bis zum Parteivorstand sollen damit einfacher arbeiten, sich beteiligen und gemeinsam Politik machen können. Die Partei behält dabei ihre Daten sicher in der eigenen Hand.
+Deswegen suchen wir Dich:
+Wir suchen zwei Kolleg*innen, die dieses Vorhaben mit uns in der IT-Stabstelle umsetzen. Im Kern geht es darum, Anforderungen aus der Partei aufzunehmen und in digitale Angebote, die Mitglieder*innen und Ehrenamtliche nutzen, sowie in die Fachanwendungen dahinter zu übersetzen und darum, dass beides zusammenpasst, sauber koordiniert und verständlich dokumentiert ist.
+Quereinsteiger*innen sind ausdrücklich willkommen: Du kommst aus einem Verband, einer Agentur, der Verwaltung, einem Produktteam oder der Wirtschaft? Dann freuen wir uns auf deine Bewerbung!
+Die Aufgaben umfassen insbesondere:
+Erheben, Bewerten und Priorisieren von Anforderungen gemeinsam mit den zuständigen Fachbereichen beim Parteivorstand und den Gliederungen, auch in Workshops mit unterschiedlichen Stakeholdern und Übersetzen in klare, umsetzbare Vorgaben für die Dienstleister*innen
+Planung und Steuerung von IT-Vorhaben im Rahmen der Modernisierung der IT-Landschaft der SPD, insbesondere bei digitalen Angeboten für Mitglieder und Ehrenamtliche sowie im Bereich der Mitgliederverwaltung
+Fachliche Begleitung der Anbindung bzw. Ablösung bestehender Fachanwendungen
+Steuerung externer Dienstleister*innen bei Konzeption, Gestaltung und Entwicklung
+Mitwirkung in der Programmorganisation: Termin-, Abhängigkeits- und Risikosteuerung auch über mehrere Dienstleister*innen hinweg, Statusberichte für Gremien, Pflege von Roadmap und Backlog
+Aufbau und Pflege einer verständlichen Dokumentation der Teilprozesse und Systemzusammenhänge
+Zusammenarbeit mit den IT-Arbeitsgruppen der SPD und den Arbeitseinheiten beim Parteivorstand
+Unterstützung bei weiteren SPD-weiten IT-Projekten und laufenden Aufgaben der IT-Stabstelle, auch in der Vertretung von Kolleg*innen
+Anforderungen:
+abgeschlossenes Studium in einer einschlägigen Fachrichtung oder eine mit Blick auf das Stellenprofil vergleichbare Qualifikation bzw. einschlägige Berufserfahrung
+nachgewiesene Erfahrung mit (IT-)Projekten (Budgetverantwortung ist von Vorteil) und mit Stakeholdern, gerne im politischen/kommunikativen Bereich
+Erfahrung in der Zusammenarbeit und mit der Steuerung von (technischen) Dienstleister*innen
+Erfahrung im Anforderungsmanagement: Bedarfe aufnehmen, Workshops mit unterschiedlichen Beteiligten moderieren, priorisieren und in verständliche Vorgaben übersetzen
+Erfahrungen in der Arbeit mit agilen Projektmanagementmethoden und -tools (Confluence, Jira) sind wünschenswert
+Technisches Grundverständnis, um mit Dienstleister*innen auf Augenhöhe zu sprechen, ist von Vorteil; Programmierkenntnisse sind nicht erforderlich
+Praxiserfahrung im Umgang mit KI-Werkzeugen und ein Bewusstsein für Datenschutz und Berechtigungen sind von Vorteil
+exzellente Kommunikationsfähigkeiten
+Organisationsfähigkeit
+Selbständigkeit, Eigenverantwortlichkeit und sicheres Auftreten
+Bereitschaft zu Wochenendarbeit und Dienstreisen
+hohe Arbeitsmotivation/ hoher Arbeitseinsatz auch in arbeitsintensiven Phasen
+Hands-on, lösungsorientiert und aktivierend in der Umsetzung
+Teamgeist und Respekt im Umgang mit anderen Menschen
+sehr hohe Identifikation mit den Werten und Zielen der SPD
+Wir bieten:
+ein spannendes und anspruchsvolles Arbeitsthema mit großer Wirksamkeit
+abwechslungsreiche Aufgaben
+sehr hohen Arbeitnehmer*innenschutz mit vielfältigen Rechten und Privilegien
+eine attraktive Vergütung
+flexible Arbeitszeitgestaltung, Betriebsvereinbarung zum mobilen Arbeiten
+gutes Betriebsklima in einer familienfreundlichen Organisation sowie zahlreiche und überdurchschnittliche Sozialleistungen
+qualifizierte fach- und persönlichkeitsspezifische Weiterbildungsmöglichkeiten
+ein freundliches, angenehmes Arbeitsumfeld und aufgeschlossene Kolleg*innen
+einen Arbeitgeber, bei dem Jede*r einen wichtigen Beitrag leistet, Politik und die Gesellschaft zu gestalten
+Fragen gerne an den Referatsleiter IT-Stabstelle, Maximilian Heidenreich:
+Maximilian.Heidenreich@spd.de
+Bewerbungsunterlagen (zusammengefasst in einer PDF-Datei) bitte bis zum 05.01.2027 an:
+bewerbung.parteivorstand@spd.de</description>
+      <guid isPermaLink="false">https://parlamentjobs.de/job/referentin-w-m-d-it-management/</guid>
+      <category>National Politics</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>SPD-Parteivorstand</dc:creator>
+    <polintel:location>Berlin</polintel:location><polintel:closingDate>2027-01-05</polintel:closingDate><polintel:descriptionSource>readability</polintel:descriptionSource></item>
   </channel>
 </rss>
