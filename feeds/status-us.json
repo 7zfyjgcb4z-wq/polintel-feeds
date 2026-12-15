@@ -1,16 +1,16 @@
 {
-  "last_run": "2026-12-14T06:01:26Z",
+  "last_run": "2026-12-15T12:25:11Z",
   "country": "us",
-  "total_active_jobs": 1344,
-  "new_jobs_found": 7,
+  "total_active_jobs": 1363,
+  "new_jobs_found": 21,
   "sources_checked": 24,
   "sources_succeeded": 23,
   "sources_failed": 1,
   "sources_disabled": 18,
   "relevance_filtered": 13,
-  "descriptions_enriched": 0,
+  "descriptions_enriched": 22,
   "feeds_generated": 6,
-  "run_duration_seconds": 87.6,
+  "run_duration_seconds": 90.6,
   "failed_sources": [
     "RAND Corporation Careers"
   ],
@@ -22,10 +22,10 @@
       "jobs_found": 53,
       "jobs_after_relevance_filter": 53,
       "descriptions_enriched": 0,
-      "duration_seconds": 10.8,
+      "duration_seconds": 11.2,
       "upstream_stale": true,
       "upstream_last_bulletin": "2026-04-27",
-      "upstream_days_since_update": 231,
+      "upstream_days_since_update": 232,
       "notes": "Description enrichment disabled for this source"
     },
     {
@@ -35,7 +35,7 @@
       "jobs_found": 200,
       "jobs_after_relevance_filter": 191,
       "descriptions_enriched": 0,
-      "duration_seconds": 54.3,
+      "duration_seconds": 41.3,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -45,7 +45,7 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.0,
+      "duration_seconds": 0.1,
       "notes": "Client error '429 Too Many Requests' for url 'https://rand.wd5.myworkdayjobs.com/wday/cxs/rand/External_Career_Site/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
     },
     {
@@ -55,7 +55,7 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.0
+      "duration_seconds": 0.1
     },
     {
       "name": "Manhattan Institute",
@@ -74,7 +74,7 @@
       "jobs_found": 10,
       "jobs_after_relevance_filter": 10,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.9,
+      "duration_seconds": 1.0,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -84,7 +84,7 @@
       "jobs_found": 18,
       "jobs_after_relevance_filter": 17,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.3,
+      "duration_seconds": 0.2,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -94,7 +94,7 @@
       "jobs_found": 4,
       "jobs_after_relevance_filter": 4,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.3,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -104,7 +104,7 @@
       "jobs_found": 21,
       "jobs_after_relevance_filter": 21,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.4,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -114,7 +114,7 @@
       "jobs_found": 11,
       "jobs_after_relevance_filter": 11,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.6,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -124,7 +124,7 @@
       "jobs_found": 11,
       "jobs_after_relevance_filter": 10,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.2,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -134,7 +134,7 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.6
+      "duration_seconds": 0.3
     },
     {
       "name": "Hoover Institution Careers",
@@ -180,17 +180,16 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.2
+      "duration_seconds": 0.6
     },
     {
       "name": "Public Affairs Council Jobs",
       "scraper_type": "selector",
       "status": "success",
-      "jobs_found": 469,
-      "jobs_after_relevance_filter": 468,
-      "descriptions_enriched": 0,
-      "duration_seconds": 0.3,
-      "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
+      "jobs_found": 438,
+      "jobs_after_relevance_filter": 437,
+      "descriptions_enriched": 22,
+      "duration_seconds": 0.4
     },
     {
       "name": "R Street Institute",
@@ -199,7 +198,7 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.1
+      "duration_seconds": 0.2
     },
     {
       "name": "Niskanen Center",
@@ -208,7 +207,7 @@
       "jobs_found": 3,
       "jobs_after_relevance_filter": 3,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.8,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -228,7 +227,7 @@
       "jobs_found": 12,
       "jobs_after_relevance_filter": 11,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.2,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -238,7 +237,7 @@
       "jobs_found": 6,
       "jobs_after_relevance_filter": 6,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.2,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -248,7 +247,7 @@
       "jobs_found": 50,
       "jobs_after_relevance_filter": 50,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.9,
+      "duration_seconds": 1.2,
       "notes": "Descriptions already substantive \u2014 enrichment skipped"
     }
   ]
