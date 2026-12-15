@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T01:26:02Z",
+  "generated_at": "2026-12-15T07:08:54Z",
   "country": "internship_graduate",
   "alerts": [],
   "_tracking": {
     "consecutive_failures": {
       "Ipsos Careers": 0,
-      "IMF Careers": 0,
+      "IMF Careers": 1,
       "PubAffairs Networking Jobs": 0
     }
   }
