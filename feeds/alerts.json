@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:30:15Z",
+  "generated_at": "2026-12-15T11:13:14Z",
   "alerts": [
     {
       "source": "European Policy Centre",
@@ -20,8 +20,8 @@
     {
       "source": "WTO Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 27,
-      "message": "WTO Careers has failed for 27 consecutive pipeline runs."
+      "consecutive_failures": 28,
+      "message": "WTO Careers has failed for 28 consecutive pipeline runs."
     },
     {
       "source": "Policy Exchange",
