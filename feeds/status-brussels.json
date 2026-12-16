@@ -1,26 +1,26 @@
 {
-  "last_run": "2026-12-15T03:53:56Z",
+  "last_run": "2026-12-16T03:02:05Z",
   "country": "brussels",
-  "total_active_jobs": 220,
-  "new_jobs_found": 7,
+  "total_active_jobs": 215,
+  "new_jobs_found": 3,
   "sources_checked": 8,
   "sources_succeeded": 8,
   "sources_failed": 0,
   "sources_disabled": 20,
   "relevance_filtered": 0,
-  "descriptions_enriched": 7,
+  "descriptions_enriched": 3,
   "feeds_generated": 6,
-  "run_duration_seconds": 66.4,
+  "run_duration_seconds": 60.6,
   "failed_sources": [],
   "per_source": [
     {
       "name": "EuroBrussels",
       "scraper_type": "dedicated",
       "status": "success",
-      "jobs_found": 70,
-      "jobs_after_relevance_filter": 70,
-      "descriptions_enriched": 2,
-      "duration_seconds": 46.9
+      "jobs_found": 65,
+      "jobs_after_relevance_filter": 65,
+      "descriptions_enriched": 1,
+      "duration_seconds": 46.1
     },
     {
       "name": "EU Training Jobs",
@@ -29,7 +29,7 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 3.1
+      "duration_seconds": 2.9
     },
     {
       "name": "ECFR",
@@ -38,7 +38,7 @@
       "jobs_found": 2,
       "jobs_after_relevance_filter": 2,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.3,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -48,7 +48,7 @@
       "jobs_found": 9,
       "jobs_after_relevance_filter": 9,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.4,
       "notes": "Enrichment skipped or failed \u2014 captcha or fetch error likely"
     },
     {
@@ -58,7 +58,7 @@
       "jobs_found": 1,
       "jobs_after_relevance_filter": 1,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.9,
+      "duration_seconds": 0.1,
       "notes": "Descriptions already substantive \u2014 enrichment skipped"
     },
     {
@@ -67,7 +67,7 @@
       "status": "success",
       "jobs_found": 36,
       "jobs_after_relevance_filter": 36,
-      "descriptions_enriched": 5,
+      "descriptions_enriched": 2,
       "duration_seconds": 0.5
     },
     {
@@ -77,7 +77,7 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.4
+      "duration_seconds": 0.7
     },
     {
       "name": "College of Europe Careers",
@@ -86,7 +86,7 @@
       "jobs_found": 0,
       "jobs_after_relevance_filter": 0,
       "descriptions_enriched": 0,
-      "duration_seconds": 0.4
+      "duration_seconds": 0.2
     }
   ]
 }
