@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Director of Development</title>
       <link>https://www.foundationlist.org/job-details/director-of-development-29-292/</link>
@@ -684,5 +684,32 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Senior Campaign Manager</title>
+      <link>https://www.foundationlist.org/job-details/test-11/</link>
+      <description>Senior Campaign Manager The California Pan-Ethnic Health Network (CPEHN) is seeking a Senior Campaign Manager. This position must be based in California with strong preference in CPEHN maintains physical offices in Oakland, Sacramento, and Los</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/test-11/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:location>Oakland</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Vice President, Development</title>
+      <link>https://www.foundationlist.org/job-details/vice-president-development-9/</link>
+      <description>Department: Development Location: US-based remote, with a strong priority for candidates within commutable distance to one of NFF’s Offices (Boston, New York, Philadelphia, Oakland, and Los Angeles) Salary Range: $177,400 - $208,700 About Non</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/vice-president-development-9/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:location>Boston</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Civil Litigation Director</title>
+      <link>https://www.foundationlist.org/job-details/civil-litigation-director/</link>
+      <description>Lead a high-impact federal civil litigation practice in defense of Muslim communities. Barakah Group is conducting this search on behalf of the Muslim Legal Fund of America (MLFA). Classification: Full-time, Exempt Reports to: Legal Director</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/civil-litigation-director/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:location>United States</polintel:location><polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
 </rss>
