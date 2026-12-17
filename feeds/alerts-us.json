@@ -1,34 +1,58 @@
 {
-  "generated_at": "2026-12-16T22:52:58Z",
+  "generated_at": "2026-12-17T20:16:45Z",
   "country": "us",
   "alerts": [
     {
       "source": "House Employment Bulletin",
       "type": "upstream_stale",
       "upstream_last_bulletin": "2026-04-27",
-      "upstream_days_since_update": 233,
-      "message": "House Employment Bulletin upstream data source has not been updated in 233 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
+      "upstream_days_since_update": 234,
+      "message": "House Employment Bulletin upstream data source has not been updated in 234 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
     },
     {
       "source": "RAND Corporation Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 8,
-      "message": "RAND Corporation Careers has failed for 8 consecutive pipeline runs."
+      "consecutive_failures": 9,
+      "message": "RAND Corporation Careers has failed for 9 consecutive pipeline runs."
+    },
+    {
+      "source": "Brookings Institution Careers",
+      "type": "zero_result_after_success",
+      "previous_count": 4,
+      "current_count": 0,
+      "consecutive_zeros": 1,
+      "message": "Brookings Institution Careers returned 0 jobs after previously returning 4. May be broken selector, site redesign, or no current vacancies."
+    },
+    {
+      "source": "Council on Foreign Relations Careers",
+      "type": "zero_result_after_success",
+      "previous_count": 21,
+      "current_count": 0,
+      "consecutive_zeros": 1,
+      "message": "Council on Foreign Relations Careers returned 0 jobs after previously returning 21. May be broken selector, site redesign, or no current vacancies."
+    },
+    {
+      "source": "American Enterprise Institute Careers",
+      "type": "zero_result_after_success",
+      "previous_count": 11,
+      "current_count": 0,
+      "consecutive_zeros": 1,
+      "message": "American Enterprise Institute Careers returned 0 jobs after previously returning 11. May be broken selector, site redesign, or no current vacancies."
     },
     {
       "source": "R Street Institute",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 22,
-      "message": "R Street Institute returned 0 jobs (was 1) for 22 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 23,
+      "message": "R Street Institute returned 0 jobs (was 1) for 23 consecutive run(s). Review selector or check for vacancies."
     }
   ],
   "_tracking": {
     "consecutive_failures": {
       "House Employment Bulletin": 0,
       "Political Job Hunt": 0,
-      "RAND Corporation Careers": 8,
+      "RAND Corporation Careers": 9,
       "Truman National Security Project": 0,
       "Manhattan Institute": 0,
       "CNAS": 0,
