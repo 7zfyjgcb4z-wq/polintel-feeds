@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Research Executive</title>
       <link>https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/8466</link>
@@ -126,5 +126,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>Ipsos</dc:creator>
     <polintel:location>Genève, Switzerland</polintel:location><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Stagiair team Sociaal</title>
+      <link>https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10309</link>
+      <description>Stage onderzoeker team Sociaal Ipsos I&amp;O Publiek is een onderzoeksbureau dat onderzoek uitvoert voor overheden en maatschappelijke organisaties. Voor Team Sociaal zoeken wij een enthousiaste stagiair(e) die wil bijdragen aan onderzoek naar actuele maatschappelijke vraagstukken. Binnen Team Sociaal doen we onderzoek op thema's als maatschappelijke ondersteuning (Wmo), jeugdhulp, sociale zekerheid, arbeidsmarkt, onderwijs en zorg. Onze opdrachtgevers zijn onder andere ministeries, gemeenten, uitvoeringsorganisaties, onderwijsinstellingen en maatschappelijke organisaties. Tijdens je stage werk je mee aan uiteenlopende onderzoeksprojecten die bijdragen aan beleid en maatschappelijke verbeteringen. Afhankelijk van lopende projecten en jouw interesses ondersteun je bij verschillende onderdelen van het onderzoeksproces. Je helpt bijvoorbeeld bij het ontwikkelen van vragenlijsten, het analyseren van onderzoeksgegevens, het uitvoeren van literatuuronderzoek, het voorbereiden van interviews of focusgroepen en het verwerken van onderzoeksresultaten in rapportages. Je werkt mee aan zowel kwalitatief als kwantitatief onderzoek en krijgt een goed beeld van het vak van onderzoeker. Ipsos I&amp;O beschikt over de benodigde onderzoekstools, databronnen en begeleiding om deze werkzaamheden uit te voeren. Je wordt begeleid door ervaren onderzoekers en krijgt de mogelijkheid om ervaring op te doen met verschillende onderzoeksmethoden.</description>
+      <guid isPermaLink="false">https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10309</guid>
+      <category>Research &amp; Polling</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Ipsos</dc:creator>
+    <polintel:location>Amsterdam, Netherlands</polintel:location><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
 </rss>
