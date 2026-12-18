@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:40:18Z",
+  "generated_at": "2026-12-18T20:18:30Z",
   "alerts": [
     {
       "source": "International IDEA",
@@ -57,46 +57,46 @@
       "source": "House Employment Bulletin",
       "type": "upstream_stale",
       "upstream_last_bulletin": "2026-04-27",
-      "upstream_days_since_update": 234,
-      "message": "House Employment Bulletin upstream data source has not been updated in 234 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
+      "upstream_days_since_update": 235,
+      "message": "House Employment Bulletin upstream data source has not been updated in 235 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
     },
     {
       "source": "RAND Corporation Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 9,
-      "message": "RAND Corporation Careers has failed for 9 consecutive pipeline runs."
+      "consecutive_failures": 10,
+      "message": "RAND Corporation Careers has failed for 10 consecutive pipeline runs."
     },
     {
       "source": "Brookings Institution Careers",
       "type": "zero_result_after_success",
       "previous_count": 4,
       "current_count": 0,
-      "consecutive_zeros": 1,
-      "message": "Brookings Institution Careers returned 0 jobs after previously returning 4. May be broken selector, site redesign, or no current vacancies."
+      "consecutive_zeros": 2,
+      "message": "Brookings Institution Careers returned 0 jobs (was 4) for 2 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "Council on Foreign Relations Careers",
       "type": "zero_result_after_success",
       "previous_count": 21,
       "current_count": 0,
-      "consecutive_zeros": 1,
-      "message": "Council on Foreign Relations Careers returned 0 jobs after previously returning 21. May be broken selector, site redesign, or no current vacancies."
+      "consecutive_zeros": 2,
+      "message": "Council on Foreign Relations Careers returned 0 jobs (was 21) for 2 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "American Enterprise Institute Careers",
       "type": "zero_result_after_success",
       "previous_count": 11,
       "current_count": 0,
-      "consecutive_zeros": 1,
-      "message": "American Enterprise Institute Careers returned 0 jobs after previously returning 11. May be broken selector, site redesign, or no current vacancies."
+      "consecutive_zeros": 2,
+      "message": "American Enterprise Institute Careers returned 0 jobs (was 11) for 2 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "R Street Institute",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 23,
-      "message": "R Street Institute returned 0 jobs (was 1) for 23 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 24,
+      "message": "R Street Institute returned 0 jobs (was 1) for 24 consecutive run(s). Review selector or check for vacancies."
     }
   ]
 }
