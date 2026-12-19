@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Director of Development</title>
       <link>https://www.foundationlist.org/job-details/director-of-development-29-292/</link>
@@ -709,6 +709,15 @@
       <guid isPermaLink="false">https://www.foundationlist.org/job-details/director-of-development-29-293/</guid>
       <category>US NGOs &amp; Advocacy</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Foundation List</dc:creator>
+    <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
+    <item>
+      <title>Senior Executive Assistant, Environment</title>
+      <link>https://www.foundationlist.org/job-details/senior-executive-assistant-environment/</link>
+      <description>Senior Executive Assistant, Environment Menlo Park, California (Full Time, Hybrid) The William and Flora Hewlett Foundation, based in Menlo Park, California, seeks a Senior Executive Assistant to support the Environment Program’s Program Direct</description>
+      <guid isPermaLink="false">https://www.foundationlist.org/job-details/senior-executive-assistant-environment/</guid>
+      <category>US NGOs &amp; Advocacy</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <dc:creator>Foundation List</dc:creator>
     <polintel:partisanLean>nonpartisan</polintel:partisanLean><polintel:descriptionSource>api</polintel:descriptionSource></item>
   </channel>
