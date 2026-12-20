@@ -1,30 +1,22 @@
 {
-  "generated_at": "2026-12-19T13:26:05Z",
+  "generated_at": "2026-12-20T13:36:36Z",
   "country": "brussels",
   "alerts": [
-    {
-      "source": "International IDEA",
-      "type": "zero_result_after_success",
-      "previous_count": 1,
-      "current_count": 0,
-      "consecutive_zeros": 3,
-      "message": "International IDEA returned 0 jobs (was 1) for 3 consecutive run(s). Review selector or check for vacancies."
-    },
     {
       "source": "European Policy Centre",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 25,
-      "message": "European Policy Centre returned 0 jobs (was 1) for 25 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 26,
+      "message": "European Policy Centre returned 0 jobs (was 1) for 26 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "College of Europe Careers",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 67,
-      "message": "College of Europe Careers returned 0 jobs (was 1) for 67 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 68,
+      "message": "College of Europe Careers returned 0 jobs (was 1) for 68 consecutive run(s). Review selector or check for vacancies."
     }
   ],
   "_tracking": {
