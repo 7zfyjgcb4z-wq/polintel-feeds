@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:36:36Z",
+  "generated_at": "2026-12-20T15:29:05Z",
   "alerts": [
     {
       "source": "European Policy Centre",
@@ -20,8 +20,8 @@
     {
       "source": "IMF Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 6,
-      "message": "IMF Careers has failed for 6 consecutive pipeline runs."
+      "consecutive_failures": 7,
+      "message": "IMF Careers has failed for 7 consecutive pipeline runs."
     },
     {
       "source": "WTO Careers",
