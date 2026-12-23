@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-22T21:13:59Z",
+  "generated_at": "2026-12-23T21:02:34Z",
   "country": "us",
   "alerts": [
     {
       "source": "House Employment Bulletin",
       "type": "upstream_stale",
       "upstream_last_bulletin": "2026-04-27",
-      "upstream_days_since_update": 239,
-      "message": "House Employment Bulletin upstream data source has not been updated in 239 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
+      "upstream_days_since_update": 240,
+      "message": "House Employment Bulletin upstream data source has not been updated in 240 days (last bulletin: 2026-04-27). Verify dwillis/house-jobs is still being maintained."
     },
     {
       "source": "Brookings Institution Careers",
       "type": "zero_result_after_success",
       "previous_count": 4,
       "current_count": 0,
-      "consecutive_zeros": 6,
-      "message": "Brookings Institution Careers returned 0 jobs (was 4) for 6 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 7,
+      "message": "Brookings Institution Careers returned 0 jobs (was 4) for 7 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "Council on Foreign Relations Careers",
       "type": "zero_result_after_success",
       "previous_count": 21,
       "current_count": 0,
-      "consecutive_zeros": 6,
-      "message": "Council on Foreign Relations Careers returned 0 jobs (was 21) for 6 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 7,
+      "message": "Council on Foreign Relations Careers returned 0 jobs (was 21) for 7 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "American Enterprise Institute Careers",
       "type": "zero_result_after_success",
       "previous_count": 11,
       "current_count": 0,
-      "consecutive_zeros": 6,
-      "message": "American Enterprise Institute Careers returned 0 jobs (was 11) for 6 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 7,
+      "message": "American Enterprise Institute Careers returned 0 jobs (was 11) for 7 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "R Street Institute",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 28,
-      "message": "R Street Institute returned 0 jobs (was 1) for 28 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 29,
+      "message": "R Street Institute returned 0 jobs (was 1) for 29 consecutive run(s). Review selector or check for vacancies."
     }
   ],
   "_tracking": {
     "consecutive_failures": {
       "House Employment Bulletin": 0,
       "Political Job Hunt": 0,
-      "RAND Corporation Careers": 0,
+      "RAND Corporation Careers": 1,
       "Truman National Security Project": 0,
       "Manhattan Institute": 0,
       "CNAS": 0,
