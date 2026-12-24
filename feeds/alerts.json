@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:58:37Z",
+  "generated_at": "2026-12-24T16:54:10Z",
   "alerts": [
     {
       "source": "College of Europe Careers",
@@ -8,6 +8,12 @@
       "current_count": 0,
       "consecutive_zeros": 72,
       "message": "College of Europe Careers returned 0 jobs (was 1) for 72 consecutive run(s). Review selector or check for vacancies."
+    },
+    {
+      "source": "IMF Careers",
+      "type": "consecutive_failure",
+      "consecutive_failures": 3,
+      "message": "IMF Careers has failed for 3 consecutive pipeline runs."
     },
     {
       "source": "WTO Careers",
