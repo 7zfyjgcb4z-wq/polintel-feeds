@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T00:26:42Z",
+  "generated_at": "2026-12-29T15:54:11Z",
   "alerts": [
     {
       "source": "College of Europe Careers",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 76,
-      "message": "College of Europe Careers returned 0 jobs (was 1) for 76 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 77,
+      "message": "College of Europe Careers returned 0 jobs (was 1) for 77 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "IMF Careers",
