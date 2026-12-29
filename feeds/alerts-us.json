@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:26:42Z",
+  "generated_at": "2026-12-29T22:00:19Z",
   "country": "us",
   "alerts": [
     {
@@ -12,47 +12,47 @@
     {
       "source": "RAND Corporation Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 3,
-      "message": "RAND Corporation Careers has failed for 3 consecutive pipeline runs."
+      "consecutive_failures": 4,
+      "message": "RAND Corporation Careers has failed for 4 consecutive pipeline runs."
     },
     {
       "source": "Brookings Institution Careers",
       "type": "zero_result_after_success",
       "previous_count": 4,
       "current_count": 0,
-      "consecutive_zeros": 12,
-      "message": "Brookings Institution Careers returned 0 jobs (was 4) for 12 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 13,
+      "message": "Brookings Institution Careers returned 0 jobs (was 4) for 13 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "Council on Foreign Relations Careers",
       "type": "zero_result_after_success",
       "previous_count": 21,
       "current_count": 0,
-      "consecutive_zeros": 12,
-      "message": "Council on Foreign Relations Careers returned 0 jobs (was 21) for 12 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 13,
+      "message": "Council on Foreign Relations Careers returned 0 jobs (was 21) for 13 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "American Enterprise Institute Careers",
       "type": "zero_result_after_success",
       "previous_count": 11,
       "current_count": 0,
-      "consecutive_zeros": 12,
-      "message": "American Enterprise Institute Careers returned 0 jobs (was 11) for 12 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 13,
+      "message": "American Enterprise Institute Careers returned 0 jobs (was 11) for 13 consecutive run(s). Review selector or check for vacancies."
     },
     {
       "source": "R Street Institute",
       "type": "zero_result_after_success",
       "previous_count": 1,
       "current_count": 0,
-      "consecutive_zeros": 34,
-      "message": "R Street Institute returned 0 jobs (was 1) for 34 consecutive run(s). Review selector or check for vacancies."
+      "consecutive_zeros": 35,
+      "message": "R Street Institute returned 0 jobs (was 1) for 35 consecutive run(s). Review selector or check for vacancies."
     }
   ],
   "_tracking": {
     "consecutive_failures": {
       "House Employment Bulletin": 0,
       "Political Job Hunt": 0,
-      "RAND Corporation Careers": 3,
+      "RAND Corporation Careers": 4,
       "Truman National Security Project": 0,
       "Manhattan Institute": 0,
       "CNAS": 0,
