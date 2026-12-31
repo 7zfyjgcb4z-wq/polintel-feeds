@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:31:47Z",
+  "generated_at": "2026-12-31T17:34:50Z",
   "alerts": [
     {
       "source": "College of Europe Careers",
@@ -12,8 +12,8 @@
     {
       "source": "IMF Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 5,
-      "message": "IMF Careers has failed for 5 consecutive pipeline runs."
+      "consecutive_failures": 6,
+      "message": "IMF Careers has failed for 6 consecutive pipeline runs."
     },
     {
       "source": "WTO Careers",
