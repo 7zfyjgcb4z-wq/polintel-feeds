@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:28:08Z",
+  "generated_at": "2027-01-01T21:10:56Z",
   "alerts": [
     {
       "source": "College of Europe Careers",
@@ -18,8 +18,8 @@
     {
       "source": "WTO Careers",
       "type": "consecutive_failure",
-      "consecutive_failures": 45,
-      "message": "WTO Careers has failed for 45 consecutive pipeline runs."
+      "consecutive_failures": 46,
+      "message": "WTO Careers has failed for 46 consecutive pipeline runs."
     },
     {
       "source": "Policy Exchange",
